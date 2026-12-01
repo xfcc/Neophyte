@@ -514,3 +514,26 @@ body[data-view] .allocation-legend .allocation-history-badge {
 .profit-dialog-actions { display: flex; justify-content: flex-end; gap: 10px; }
 .profit-dialog-actions button { min-height: 44px; padding: 0 18px; border: 1px solid var(--line); border-radius: 8px; font: inherit; cursor: pointer; background: var(--surface); color: var(--ink); }
 .profit-dialog-actions [type="submit"] { background: var(--primary); border-color: var(--primary); color: #fff; }
+
+body[data-view="take-profit"] :is(.v2-date,#v2-coverage,#v2-status){display:none}
+.tp-board{font-variant-numeric:tabular-nums}
+.tp-controls{margin:20px 0 4px;display:flex;justify-content:space-between;align-items:center;gap:10px;flex-wrap:wrap}
+.tp-help,.tp-fund small,.tp-empty{color:var(--muted);font-size:12px}
+.tp-controls .allocation-range-tabs{max-width:100%;flex-wrap:wrap}
+.tp-fund{margin:24px 0}.tp-fund h2{font-size:19px;margin:0 0 10px}
+.tp-scroll{overflow:auto;background:var(--surface);border:1px solid var(--line);border-radius:9px}
+.tp-fund table{width:100%;border-collapse:collapse;font-size:14px;white-space:nowrap}
+.tp-fund :is(th,td){padding:10px 14px;text-align:center;border-bottom:1px solid var(--line)}
+.tp-fund thead th{background:var(--surface-subtle);font-size:13px}
+.tp-fund tbody th,.tp-fund thead th:first-child{text-align:left}
+.tp-fund small{display:block;font-weight:400;margin-top:2px}.tp-fund tbody tr:last-child>*{border:0}
+.tp-state{font-size:13px;color:var(--muted)}.tp-state.hit,.tp-state.done{padding:3px 7px;border-radius:4px;font-weight:600}
+.tp-state.hit{color:#845522;background:#fff1d8}.tp-state.done{color:var(--primary-strong);background:var(--primary-soft)}
+@media(max-width:650px){.tp-fund :is(th,td){padding:9px}.tp-fund th:first-child{position:sticky;left:0;background:var(--surface)}}
+
+.tp-fund h2 small{display:inline-block;font-weight:400;margin-left:8px}
+
+.pe-rank { display: inline-block; box-sizing: border-box; width: 7em; padding: .24em .6em; border: 1px solid currentColor; border-radius: 5px; text-align: left; font-variant-numeric: tabular-nums; background: linear-gradient(to right, var(--pe-fill) var(--rank), #eff2f5 var(--rank)); }
+.pe-low { color: #086747; --pe-fill: #b6e5d4; }
+.pe-mid { color: #1856ac; --pe-fill: #bfd6fc; }
+.pe-high { color: #ae3035; --pe-fill: #f7d7d4; }

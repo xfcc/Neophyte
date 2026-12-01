@@ -16,15 +16,16 @@
     }
     return payload;
   }
-  const currentTab = () => ['holdings','profit','volatility'].includes(location.hash.slice(1)) ? 'holdings' : 'allocation';
+  const currentTab = () => location.hash==='#take-profit' && window.NeophyteTakeProfit ? 'take-profit' : ['holdings','profit','volatility'].includes(location.hash.slice(1)) ? 'holdings' : 'allocation';
   function activate() {
     const tab = currentTab();
     document.body?.setAttribute('data-view',tab);
     document.querySelectorAll('[data-v2-tab]').forEach(a=>{if(a.dataset.v2Tab===tab)a.setAttribute('aria-current','page');else a.removeAttribute('aria-current');});
     document.querySelectorAll('[data-v2-panel]').forEach(x=>x.hidden=x.dataset.v2Panel!==tab);
-    $('#v2-title').textContent={allocation:'资产配置',holdings:'持仓实盘'}[tab];
+    $('#v2-title').textContent={allocation:'资产配置',holdings:'持仓实盘','take-profit':'交易止盈'}[tab];
     if(state.snapshots.length)renderCoverage();
-    $('#v2-subtitle').textContent='';
+    $('#v2-subtitle').textContent=tab==='take-profit'?'按直持基金的每一笔申购，跟踪季度末的止盈档位。':'';
+    if(tab==='take-profit')window.NeophyteTakeProfit.open();
   }
   function renderCoverage() {
     const allocationView=currentTab()==='allocation';

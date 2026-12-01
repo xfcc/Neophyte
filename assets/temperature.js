@@ -2,25 +2,11 @@
 (() => {
   let latestRequest = 0;
   const format = new Intl.NumberFormat('zh-CN', {maximumFractionDigits: 1});
-  const signed = new Intl.NumberFormat('zh-CN', {maximumFractionDigits: 1, signDisplay: 'exceptZero'});
-  const columns = ['产品名称', '持仓占比', '分类占比', '5日波动', '30日波动', '波动率', '温度', '持仓盈亏'];
+  const columns = ['产品名称', '持仓占比', '分类占比', '5日波动', '30日波动', 'PE 分位', '温度', '持仓盈亏'];
   const temperatureBands = [
     [20, 'cold', '偏冷'], [40, 'cool', '较冷'], [60, 'neutral', '居中'],
     [80, 'warm', '较热'], [Infinity, 'hot', '偏热']
   ];
-  function waveCell(wave, dateNote) {
-    const {rank, level} = wave;
-    if (['数据不足', '仅记录'].includes(level) ||
-        !Number.isFinite(rank) || rank < 0 || rank > 1) return '<td>—</td>';
-    const text = signed.format(200 * rank - 100) + '%';
-    // Test percentile boundaries directly so rounding cannot trigger a stronger color.
-    const intensity = rank < .1 || rank > .9 ? 'extreme' : rank < .2 || rank > .8 ? 'alert' : '';
-    const direction = rank > .5 ? 'positive' : 'negative';
-    const tone = intensity ? ` v2-wave-${direction} v2-wave-${intensity}` : '';
-    const badge = `<span class="v2-wave${tone}">${text}</span>`;
-    return `<td title="5日涨跌幅历史百分位 ${format.format(rank * 100)}%。波动率 = 2 × 历史百分位 − 100%">${badge}${dateNote}</td>`;
-  }
-
   function change(value, percent) {
     const text = percent(value, true);
     if (!Number.isFinite(value)) return '—';
@@ -55,7 +41,7 @@
       const definitions = {
         '持仓占比': '占全账户投资资产的比例',
         '分类占比': '占该细分类资产的比例',
-        '波动率': '5日累计涨跌幅在该产品历史5日涨跌幅中的百分位，经 2 × 百分位 − 100% 换算'
+        'PE 分位': '当前市盈率在近十年可比历史中的百分位；不足十年取全部可用历史'
       };
       return `${summary}<div class="v2-table-wrap" role="region" aria-labelledby="${e(labelledBy)}" tabindex="0">
         <table aria-labelledby="${e(labelledBy)}">
@@ -81,7 +67,7 @@
                   <td>${e(position.name)}<small>${e(position.symbol)} · ${[...new Set(positions.map(source))].join('／')}</small></td>
                   <td>${percent(globalWeight)}</td><td>${percent(weight)}</td>
                   <td>${change(wave.cumulative, percent)}${dateNote}</td><td data-return-30d>—</td>
-                  ${waveCell(wave, dateNote)}
+                  <td data-pe>—</td>
                   <td data-temperature>—</td><td class="profit-sensitive"><div class="profit-value">${profit}</div></td></tr>`;
               }).join('')}</tbody>`;
           }).join('') || empty}
@@ -99,6 +85,15 @@
         const longReturn = longReturns?.products?.[`${market}:${symbol}`];
         row.querySelector('[data-return-30d]').innerHTML = change(longReturn?.cumulative ?? longReturn, percent);
         const product = temperatures?.products?.[symbol];
+        const pe = product?.pe;
+        const rank = pe?.pe_percentile;
+        if (Number.isFinite(rank) && rank >= 0 && rank <= 100) {
+          const cell = row.querySelector('[data-pe]');
+          const tone = rank < 30 ? 'low' : rank >= 70 ? 'high' : 'mid';
+          cell.innerHTML = `<span class="pe-rank pe-${tone}" style="--rank:${rank}%"><span>${rank.toFixed(1)}%</span></span>`;
+          cell.title = [pe.name, '估值日 ' + pe.valuation_date,
+            pe.history_start && '历史起点 ' + pe.history_start].filter(Boolean).join(' · ');
+        }
         const temperature = row.querySelector('[data-temperature]');
         const price = product?.price_context;
         if (price?.status === 'calculated' && Number.isFinite(price.price_percentile)) {

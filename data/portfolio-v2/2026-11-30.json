@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
   "reference_date": "2026-11-30",
-  "generated_at": "2026-12-01T09:31:46+08:00",
+  "generated_at": "2026-12-01T17:48:24+08:00",
   "valuation_input_date": "2026-11-30",
   "configuration_versions": {
     "holdings": "9b0ae8b59500da27012ced100183dc122074d6d5caab86e8186d790eb74fd8f5",
@@ -562,7 +562,7 @@
       "denominator_id": "direct_equity_funds",
       "status": "complete",
       "target_version": "a41a6cc534189730b50348cff85ca8c81e19387d669d5b0778d678c90373447c",
-      "holding_return": -0.01855401391446643,
+      "holding_return": -0.01765301012548556,
       "holding_return_coverage": 1.0,
       "children": [
         {
@@ -581,7 +581,7 @@
           "actual_weight": 0.16635028415082811,
           "target_weight": 0.15,
           "delta_pp": 1.635028415082812,
-          "holding_return": 0.016473466527123132,
+          "holding_return": 0.02208307710853546,
           "holding_return_coverage": 1.0,
           "status": "complete"
         },
@@ -674,7 +674,7 @@
       "denominator_id": "direct_equity_funds:cn_dividend",
       "status": "complete",
       "target_version": null,
-      "holding_return": 0.016473466527123132,
+      "holding_return": 0.02208307710853546,
       "holding_return_coverage": 1.0,
       "children": [
         {
@@ -683,7 +683,7 @@
           "actual_weight": 1.0,
           "target_weight": null,
           "delta_pp": null,
-          "holding_return": 0.016473466527123132,
+          "holding_return": 0.02208307710853546,
           "holding_return_coverage": 1.0,
           "status": "complete"
         }
@@ -778,7 +778,7 @@
       "denominator_id": "equity",
       "status": "estimated",
       "target_version": null,
-      "holding_return": -0.05308538411798429,
+      "holding_return": -0.05248264907303694,
       "holding_return_coverage": 1.0,
       "children": [
         {
@@ -787,7 +787,7 @@
           "actual_weight": 0.6933546129275997,
           "target_weight": null,
           "delta_pp": null,
-          "holding_return": -0.01855401391446643,
+          "holding_return": -0.01765301012548556,
           "holding_return_coverage": 1.0,
           "status": "complete"
         },
@@ -819,7 +819,7 @@
       "denominator_id": "global",
       "status": "estimated",
       "target_version": "a41a6cc534189730b50348cff85ca8c81e19387d669d5b0778d678c90373447c",
-      "holding_return": -0.03760036328081965,
+      "holding_return": -0.03720552082298874,
       "holding_return_coverage": 1.0,
       "children": [
         {
@@ -828,7 +828,7 @@
           "actual_weight": 0.5598587864113306,
           "target_weight": 0.6,
           "delta_pp": -4.01412135886694,
-          "holding_return": -0.05308538411798429,
+          "holding_return": -0.05248264907303694,
           "holding_return_coverage": 1.0,
           "status": "estimated"
         },
@@ -1076,7 +1076,7 @@
       "denominator_id": "profit:equity:cn_dividend",
       "status": "complete",
       "target_version": null,
-      "holding_return": 0.002858014339501933,
+      "holding_return": 0.006723367225761095,
       "holding_return_coverage": 1.0,
       "children": [
         {
@@ -1085,7 +1085,7 @@
           "actual_weight": 0.698414154134663,
           "target_weight": null,
           "delta_pp": null,
-          "holding_return": 0.016473466527123132,
+          "holding_return": 0.02208307710853546,
           "holding_return_coverage": 1.0,
           "status": "complete"
         },
@@ -1399,7 +1399,7 @@
       "market_date": "2026-11-30",
       "date_difference": false,
       "daily_return": -0.004296392207639332,
-      "holding_return": 0.016473466527123132,
+      "holding_return": 0.02208307710853546,
       "class_weight": 0.11533973687779364,
       "global_weight": 0.06457396511340373,
       "status": "confirmed",
