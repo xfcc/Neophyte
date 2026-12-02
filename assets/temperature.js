@@ -35,7 +35,9 @@
       ? rows.reduce((total, row) => total + row[field], 0) : null;
     target.innerHTML = renderClassTables(groups, 'holdings', (sections, labelledBy, assetClass) => {
       const showPe = assetClass === 'equity';
+      const showTemperature = assetClass !== 'cash';
       const headings = columns.filter(name => showPe || name !== 'PE 分位')
+        .filter(name => showTemperature || name !== '温度')
         .map(name => assetClass === 'gold' && name === '温度' ? '黄金历史价格分位' : name);
       const empty = `<tbody><tr><td colspan="${headings.length}">暂无持仓</td></tr></tbody>`;
       const category = sections.length === 1 ? sections[0] : null;
@@ -70,7 +72,7 @@
                   <td>${percent(globalWeight)}</td><td>${percent(weight)}</td>
                   <td>${change(wave.cumulative, percent)}${dateNote}</td><td data-return-30d>—</td>
                   ${showPe ? '<td data-pe>—</td>' : ''}
-                  <td data-temperature>—</td><td class="profit-sensitive"><div class="profit-value">${profit}</div></td></tr>`;
+                  ${showTemperature ? '<td data-temperature>—</td>' : ''}<td class="profit-sensitive"><div class="profit-value">${profit}</div></td></tr>`;
               }).join('')}</tbody>`;
           }).join('') || empty}
         </table></div>`;
@@ -97,6 +99,7 @@
             pe.history_start && '历史起点 ' + pe.history_start].filter(Boolean).join(' · ');
         }
         const temperature = row.querySelector('[data-temperature]');
+        if (!temperature) return;
         const price = product?.price_context;
         if (price?.status === 'calculated' && Number.isFinite(price.price_percentile)) {
           temperature.textContent = format.format(price.price_percentile) + '%';
