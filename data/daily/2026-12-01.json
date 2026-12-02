@@ -1,0 +1,552 @@
+{
+  "schema_version": 1,
+  "reference_date": "2026-12-01",
+  "observations": [
+    {
+      "asset_id": "fund-cn-002656",
+      "symbol": "002656",
+      "status": "confirmed",
+      "market_date": "2026-12-01",
+      "daily_return": -0.027154046997388992,
+      "five_day_return": 0.0803578825283735,
+      "volatility": {
+        "basis": "historical_percentile",
+        "return_window": "daily",
+        "percentile": 0.035901573215006054,
+        "level": "attention",
+        "description": "异常波动"
+      },
+      "five_day_volatility": {
+        "basis": "historical_percentile",
+        "return_window": "five_day",
+        "percentile": 0.978989898989899,
+        "level": "attention",
+        "description": "异常波动"
+      },
+      "holding": {
+        "return": -0.01986578787480553,
+        "group_weight": 0.1726601002658602
+      }
+    },
+    {
+      "asset_id": "fund-cn-022444",
+      "symbol": "022444",
+      "status": "confirmed",
+      "market_date": "2026-12-01",
+      "daily_return": -0.008196721311475308,
+      "five_day_return": 0.037142857142857366,
+      "volatility": {
+        "basis": "historical_percentile",
+        "return_window": "daily",
+        "percentile": 0.16312056737588654,
+        "level": "normal",
+        "description": "正常波动"
+      },
+      "five_day_volatility": {
+        "basis": "historical_percentile",
+        "return_window": "five_day",
+        "percentile": 0.9594272076372315,
+        "level": "attention",
+        "description": "异常波动"
+      },
+      "holding": {
+        "return": -0.06782437865283708,
+        "group_weight": 0.27346220823434086
+      }
+    },
+    {
+      "asset_id": "fund-cn-007466",
+      "symbol": "007466",
+      "status": "confirmed",
+      "market_date": "2026-12-01",
+      "daily_return": 0.0017732592505024236,
+      "five_day_return": -0.00644858717317387,
+      "volatility": {
+        "basis": "historical_percentile",
+        "return_window": "daily",
+        "percentile": 0.5763111373011196,
+        "level": "normal",
+        "description": "正常波动"
+      },
+      "five_day_volatility": {
+        "basis": "historical_percentile",
+        "return_window": "five_day",
+        "percentile": 0.3290017720023627,
+        "level": "normal",
+        "description": "正常波动"
+      },
+      "holding": {
+        "return": 0.018275937504532713,
+        "group_weight": 0.16844126114468658
+      }
+    },
+    {
+      "asset_id": "fund-cn-019923",
+      "symbol": "019923",
+      "status": "confirmed",
+      "market_date": "2026-12-01",
+      "daily_return": -0.01133317085059704,
+      "five_day_return": 0.06420935265953953,
+      "volatility": {
+        "basis": "historical_percentile",
+        "return_window": "daily",
+        "percentile": 0.19006849315068494,
+        "level": "normal",
+        "description": "正常波动"
+      },
+      "five_day_volatility": {
+        "basis": "historical_percentile",
+        "return_window": "five_day",
+        "percentile": 0.9603448275862069,
+        "level": "attention",
+        "description": "异常波动"
+      },
+      "holding": {
+        "return": -0.046357332994431566,
+        "group_weight": 0.0610529694030496
+      }
+    },
+    {
+      "asset_id": "fund-cn-007169",
+      "symbol": "007169",
+      "status": "confirmed",
+      "market_date": "2026-12-01",
+      "daily_return": 0.0003954522985665232,
+      "five_day_return": 0.00039545229856630115,
+      "volatility": {
+        "basis": "historical_percentile",
+        "return_window": "daily",
+        "percentile": 0.8153230417381361,
+        "level": "normal",
+        "description": "正常波动"
+      },
+      "five_day_volatility": {
+        "basis": "historical_percentile",
+        "return_window": "five_day",
+        "percentile": 0.369054441260745,
+        "level": "normal",
+        "description": "正常波动"
+      },
+      "holding": {
+        "return": 0.0019442284910426988,
+        "group_weight": 0.36913139254840693
+      }
+    },
+    {
+      "asset_id": "fund-cn-000191",
+      "symbol": "000191",
+      "status": "confirmed",
+      "market_date": "2026-12-01",
+      "daily_return": 0.000807932427469682,
+      "five_day_return": -0.0007333528894101216,
+      "volatility": {
+        "basis": "historical_percentile",
+        "return_window": "daily",
+        "percentile": 0.8304334071496362,
+        "level": "normal",
+        "description": "正常波动"
+      },
+      "five_day_volatility": {
+        "basis": "historical_percentile",
+        "return_window": "five_day",
+        "percentile": 0.15235983528666455,
+        "level": "normal",
+        "description": "正常波动"
+      },
+      "holding": {
+        "return": 0.0034612268944693714,
+        "group_weight": 0.2027045716970318
+      }
+    },
+    {
+      "asset_id": "fund-cn-006662",
+      "symbol": "006662",
+      "status": "confirmed",
+      "market_date": "2026-12-01",
+      "daily_return": 9.850275807732345e-05,
+      "five_day_return": 9.850275807732345e-05,
+      "volatility": {
+        "basis": "historical_percentile",
+        "return_window": "daily",
+        "percentile": 0.4627027027027027,
+        "level": "normal",
+        "description": "正常波动"
+      },
+      "five_day_volatility": {
+        "basis": "historical_percentile",
+        "return_window": "five_day",
+        "percentile": 0.090465872156013,
+        "level": "attention",
+        "description": "异常波动"
+      },
+      "holding": {
+        "return": -0.0008856524306237734,
+        "group_weight": 0.0712317876845545
+      }
+    },
+    {
+      "asset_id": "stock-hk-03933",
+      "symbol": "03933",
+      "status": "confirmed",
+      "market_date": "2026-12-01",
+      "daily_return": 0.00647948164146861,
+      "five_day_return": 0.042505592841163065,
+      "volatility": {
+        "basis": "historical_percentile",
+        "return_window": "daily",
+        "percentile": 0.6261682242990654,
+        "level": "normal",
+        "description": "正常波动"
+      },
+      "five_day_volatility": {
+        "basis": "historical_percentile",
+        "return_window": "five_day",
+        "percentile": 0.7653061224489796,
+        "level": "normal",
+        "description": "正常波动"
+      },
+      "holding": {
+        "return": -0.06799999999999995,
+        "group_weight": 0.073098574316361
+      }
+    },
+    {
+      "asset_id": "stock-us-lkncy",
+      "symbol": "LKNCY",
+      "status": "confirmed",
+      "market_date": "2026-12-01",
+      "daily_return": -0.015265131226566697,
+      "five_day_return": -0.009161950956615206,
+      "volatility": {
+        "basis": "historical_percentile",
+        "return_window": "daily",
+        "percentile": 0.3289299867899604,
+        "level": "normal",
+        "description": "正常波动"
+      },
+      "five_day_volatility": {
+        "basis": "historical_percentile",
+        "return_window": "five_day",
+        "percentile": 0.4556291390728477,
+        "level": "normal",
+        "description": "正常波动"
+      },
+      "holding": {
+        "return": 0.09761194029850762,
+        "group_weight": 0.14996501935177564
+      }
+    },
+    {
+      "asset_id": "stock-hk-01810",
+      "symbol": "01810",
+      "status": "confirmed",
+      "market_date": "2026-12-01",
+      "daily_return": -0.03967065868263464,
+      "five_day_return": -0.03169811320754723,
+      "volatility": {
+        "basis": "historical_percentile",
+        "return_window": "daily",
+        "percentile": 0.057905337361530716,
+        "level": "attention",
+        "description": "异常波动"
+      },
+      "five_day_volatility": {
+        "basis": "historical_percentile",
+        "return_window": "five_day",
+        "percentile": 0.28809283551967707,
+        "level": "normal",
+        "description": "正常波动"
+      },
+      "holding": {
+        "return": 0.004305283757338518,
+        "group_weight": 0.10733673344536901
+      }
+    },
+    {
+      "asset_id": "stock-hk-02020",
+      "symbol": "02020",
+      "status": "confirmed",
+      "market_date": "2026-12-01",
+      "daily_return": -0.005366726296958668,
+      "five_day_return": 0.037313432835821114,
+      "volatility": {
+        "basis": "historical_percentile",
+        "return_window": "daily",
+        "percentile": 0.40421904964841254,
+        "level": "normal",
+        "description": "正常波动"
+      },
+      "five_day_volatility": {
+        "basis": "historical_percentile",
+        "return_window": "five_day",
+        "percentile": 0.7359778204307955,
+        "level": "normal",
+        "description": "正常波动"
+      },
+      "holding": {
+        "return": 0.14560439560439575,
+        "group_weight": 0.08721632472080841
+      }
+    },
+    {
+      "asset_id": "stock-hk-02097",
+      "symbol": "02097",
+      "status": "confirmed",
+      "market_date": "2026-12-01",
+      "daily_return": -0.015995260663507205,
+      "five_day_return": 0.0667951188182403,
+      "volatility": {
+        "basis": "historical_percentile",
+        "return_window": "daily",
+        "percentile": 0.29428571428571426,
+        "level": "normal",
+        "description": "正常波动"
+      },
+      "five_day_volatility": {
+        "basis": "historical_percentile",
+        "return_window": "five_day",
+        "percentile": 0.8641618497109826,
+        "level": "normal",
+        "description": "正常波动"
+      },
+      "holding": {
+        "return": -0.10938337801608577,
+        "group_weight": 0.173700617939164
+      }
+    },
+    {
+      "asset_id": "stock-hk-02150",
+      "symbol": "02150",
+      "status": "confirmed",
+      "market_date": "2026-12-01",
+      "daily_return": 0.007194244604316502,
+      "five_day_return": 0.02941176470588225,
+      "volatility": {
+        "basis": "historical_percentile",
+        "return_window": "daily",
+        "percentile": 0.6434852118305355,
+        "level": "normal",
+        "description": "正常波动"
+      },
+      "five_day_volatility": {
+        "basis": "historical_percentile",
+        "return_window": "five_day",
+        "percentile": 0.7385725741780272,
+        "level": "normal",
+        "description": "正常波动"
+      },
+      "holding": {
+        "return": -0.339622641509434,
+        "group_weight": 0.027451181341981063
+      }
+    },
+    {
+      "asset_id": "stock-hk-09618",
+      "symbol": "09618",
+      "status": "confirmed",
+      "market_date": "2026-12-01",
+      "daily_return": -0.03393025447690856,
+      "five_day_return": 0.056156620298815296,
+      "volatility": {
+        "basis": "historical_percentile",
+        "return_window": "daily",
+        "percentile": 0.10365448504983389,
+        "level": "normal",
+        "description": "正常波动"
+      },
+      "five_day_volatility": {
+        "basis": "historical_percentile",
+        "return_window": "five_day",
+        "percentile": 0.8234510326449034,
+        "level": "normal",
+        "description": "正常波动"
+      },
+      "holding": {
+        "return": -0.004815720998873729,
+        "group_weight": 0.10719032714487844
+      }
+    },
+    {
+      "asset_id": "stock-hk-09988",
+      "symbol": "09988",
+      "status": "confirmed",
+      "market_date": "2026-12-01",
+      "daily_return": -0.018539325842696686,
+      "five_day_return": 0.06265206812652058,
+      "volatility": {
+        "basis": "historical_percentile",
+        "return_window": "daily",
+        "percentile": 0.24528301886792453,
+        "level": "normal",
+        "description": "正常波动"
+      },
+      "five_day_volatility": {
+        "basis": "historical_percentile",
+        "return_window": "five_day",
+        "percentile": 0.849908480780964,
+        "level": "normal",
+        "description": "正常波动"
+      },
+      "holding": {
+        "return": -0.4114317671870684,
+        "group_weight": 0.2740412217396624
+      }
+    },
+    {
+      "asset_id": "fund-cn-013308",
+      "symbol": "013308",
+      "status": "confirmed",
+      "market_date": "2026-12-01",
+      "daily_return": -0.02246038080036472,
+      "five_day_return": 0.033261026753434564,
+      "volatility": {
+        "basis": "historical_percentile",
+        "return_window": "daily",
+        "percentile": 0.10896817743490839,
+        "level": "normal",
+        "description": "正常波动"
+      },
+      "five_day_volatility": {
+        "basis": "historical_percentile",
+        "return_window": "five_day",
+        "percentile": 0.7841239109390126,
+        "level": "normal",
+        "description": "正常波动"
+      },
+      "holding": {
+        "return": -0.04947749980011984,
+        "group_weight": 0.06085212927279513
+      }
+    },
+    {
+      "asset_id": "fund-cn-007171",
+      "symbol": "007171",
+      "status": "confirmed",
+      "market_date": "2026-12-01",
+      "daily_return": 0.0006882989183876198,
+      "five_day_return": 0.0006882989183878419,
+      "volatility": {
+        "basis": "historical_percentile",
+        "return_window": "daily",
+        "percentile": 0.7748659916617034,
+        "level": "normal",
+        "description": "正常波动"
+      },
+      "five_day_volatility": {
+        "basis": "historical_percentile",
+        "return_window": "five_day",
+        "percentile": 0.4376119402985075,
+        "level": "normal",
+        "description": "正常波动"
+      },
+      "holding": {
+        "return": 0.0008786519592163256,
+        "group_weight": 0.3569322480700067
+      }
+    },
+    {
+      "asset_id": "fund-cn-000216",
+      "symbol": "000216",
+      "status": "confirmed",
+      "market_date": "2026-12-01",
+      "daily_return": -0.006712647069671451,
+      "five_day_return": 0.001934595781093229,
+      "volatility": {
+        "basis": "historical_percentile",
+        "return_window": "daily",
+        "percentile": 0.1398156974896727,
+        "level": "normal",
+        "description": "正常波动"
+      },
+      "five_day_volatility": {
+        "basis": "historical_percentile",
+        "return_window": "five_day",
+        "percentile": 0.5046134266624245,
+        "level": "normal",
+        "description": "正常波动"
+      },
+      "holding": {
+        "return": -0.07141632982710377,
+        "group_weight": null
+      }
+    },
+    {
+      "asset_id": "fund-cn-501302",
+      "symbol": "501302",
+      "status": "confirmed",
+      "market_date": "2026-12-01",
+      "daily_return": -0.004744843613827765,
+      "five_day_return": 0.024215246636771326,
+      "volatility": {
+        "basis": "historical_percentile",
+        "return_window": "daily",
+        "percentile": 0.3147555961626313,
+        "level": "normal",
+        "description": "正常波动"
+      },
+      "five_day_volatility": {
+        "basis": "historical_percentile",
+        "return_window": "five_day",
+        "percentile": 0.8210526315789474,
+        "level": "normal",
+        "description": "正常波动"
+      },
+      "holding": {
+        "return": -0.025649702713430256,
+        "group_weight": 0.1560374626257108
+      }
+    },
+    {
+      "asset_id": "fund-cn-000968",
+      "symbol": "000968",
+      "status": "confirmed",
+      "market_date": "2026-12-01",
+      "daily_return": -0.017527238275698798,
+      "five_day_return": 0.02864228146311243,
+      "volatility": {
+        "basis": "historical_percentile",
+        "return_window": "daily",
+        "percentile": 0.0742201505916099,
+        "level": "attention",
+        "description": "异常波动"
+      },
+      "five_day_volatility": {
+        "basis": "historical_percentile",
+        "return_window": "five_day",
+        "percentile": 0.8614003590664273,
+        "level": "normal",
+        "description": "正常波动"
+      },
+      "holding": {
+        "return": -0.022985913383939294,
+        "group_weight": 0.0521546817055072
+      }
+    },
+    {
+      "asset_id": "fund-cn-005554",
+      "symbol": "005554",
+      "status": "confirmed",
+      "market_date": "2026-12-01",
+      "daily_return": -0.004028812110853486,
+      "five_day_return": 0.026680090611628238,
+      "volatility": {
+        "basis": "historical_percentile",
+        "return_window": "daily",
+        "percentile": 0.3595505617977528,
+        "level": "normal",
+        "description": "正常波动"
+      },
+      "five_day_volatility": {
+        "basis": "historical_percentile",
+        "return_window": "five_day",
+        "percentile": 0.8149779735682819,
+        "level": "normal",
+        "description": "正常波动"
+      },
+      "holding": {
+        "return": 0.036669457331202526,
+        "group_weight": 0.0553391873480496
+      }
+    }
+  ]
+}
