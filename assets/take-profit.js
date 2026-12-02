@@ -30,7 +30,12 @@
   function statusCell(lot,n,threshold) {
     let label='未达成', kind='waiting';
     if(privacy && !lot?.states) return '<td>***</td>';
-    if(lot.states) {
+    if(productType==='stocks'){
+      kind=lot?.states?.[n-1];
+      if(kind!=='hit' && kind!=='waiting') return '<td title="缺少核对档位所需的收盘价">—</td>';
+      label=kind==='hit'?'已达成':'未达成';
+    }
+    else if(lot.states) {
       kind = lot.states[n-1];
       if(kind==='unknown') return '<td title="缺少核对档位所需的记录">—</td>';
       label = {waiting:'未达成',hit:'已达成待止盈',done:'已止盈'}[kind];
@@ -75,7 +80,7 @@
       '<button type="button" data-product="'+key+'" aria-pressed="'+(productType===key)+'">'+label+'</button>').join('');
     panel.innerHTML='<div class="tp-controls"><div class="allocation-range-tabs" role="group" aria-label="投资品类别">'+productTabs+'</div></div>'+
       (productType==='funds'?'<div class="tp-controls"><div class="allocation-range-tabs" role="group" aria-label="基金分类">'+tabs+'</div></div>'+
-      '<p class="tp-help">仓位比例按该笔占本基金当前直持份额计算，含未拆分的旧仓。盈亏按含申购费成本计算。档位按季末净值判断，赎回确认后记为已止盈。</p>':'')+
+      '<p class="tp-help">仓位比例按该笔占本基金当前直持份额计算，含未拆分的旧仓。盈亏按含申购费成本计算。档位按季末净值判断，赎回确认后记为已止盈。</p>':'<p class="tp-help">按每笔成交价监控每日收盘涨幅，曾触及的档位标为已达成。</p>')+
       (productType==='stocks'&&!sorted.length?'<p>暂无直持个股</p>':'')+
       sorted.map(fundTable).join('');
   }
