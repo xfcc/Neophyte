@@ -29,6 +29,7 @@
 
   function statusCell(lot,n,threshold) {
     let label='未达成', kind='waiting';
+    if(privacy && !lot?.states) return '<td>***</td>';
     if(lot.states) {
       kind = lot.states[n-1];
       if(kind==='unknown') return '<td title="缺少核对档位所需的记录">—</td>';
@@ -49,7 +50,7 @@
       const pnl=detail ? profitValue(detail.pnl) : '***';
       return '<tr><th scope="row">第 '+lot.number+' 笔<small>'+day+'</small></th>'+
       '<td>'+percent(lot.weight)+'</td><td>'+pnl+'</td>'+
-      levels.map((threshold,i)=>statusCell(lot,i+1,threshold)).join('')+'</tr>';}).join('');
+      levels.map((threshold,i)=>statusCell(detail,i+1,threshold)).join('')+'</tr>';}).join('');
     if(!levels.length)return '<section class="tp-fund"><h2>'+e(fund.name)+'</h2><p>尚未配置止盈档位</p></section>';
     return '<section class="tp-fund"><h2 id="'+e(heading)+'">'+e(fund.name)+' <small>全账户占比 '+window.Neophyte2.percent(fund.global_weight)+'</small></h2>'+
       '<div class="tp-scroll" tabindex="0" role="region" aria-labelledby="'+e(heading)+'"><table aria-labelledby="'+e(heading)+'"><thead><tr>'+
