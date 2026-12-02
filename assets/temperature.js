@@ -35,9 +35,9 @@
       ? rows.reduce((total, row) => total + row[field], 0) : null;
     target.innerHTML = renderClassTables(groups, 'holdings', (sections, labelledBy, assetClass) => {
       const showPe = assetClass === 'equity';
-      const showTemperature = assetClass !== 'cash';
+      const isCash = assetClass === 'cash';
       const headings = columns.filter(name => showPe || name !== 'PE 分位')
-        .filter(name => showTemperature || name !== '温度')
+        .filter(name => !isCash || !['温度', '5日波动', '30日波动'].includes(name))
         .map(name => assetClass === 'gold' && name === '温度' ? '黄金历史价格分位' : name);
       const empty = `<tbody><tr><td colspan="${headings.length}">暂无持仓</td></tr></tbody>`;
       const category = sections.length === 1 ? sections[0] : null;
@@ -63,16 +63,16 @@
             return `<tbody>
               ${holdings.map(({positions, weight, globalWeight}) => {
                 const [position] = positions;
-                const wave = volatility(position);
-                const dateNote = wave.marketDate ? `<small>截至 ${e(wave.marketDate)}</small>` : '';
+                const wave = isCash ? null : volatility(position);
+                const dateNote = wave?.marketDate ? `<small>截至 ${e(wave.marketDate)}</small>` : '';
                 const profit = positions.length === 1 ? profitValue(position) : positions
                   .map(row => `<div class="holding-profit-source"><span>${source(row)}</span>${profitValue(row)}</div>`).join('');
                 return `<tr data-temperature-symbol="${e(position.symbol)}" data-market="${e(position.market)}">
                   <td>${e(position.name)}<small>${e(position.symbol)} · ${[...new Set(positions.map(source))].join('／')}</small></td>
                   <td>${percent(globalWeight)}</td><td>${percent(weight)}</td>
-                  <td>${change(wave.cumulative, percent)}${dateNote}</td><td data-return-30d>—</td>
+                  ${wave ? `<td>${change(wave.cumulative, percent)}${dateNote}</td><td data-return-30d>—</td>` : ''}
                   ${showPe ? '<td data-pe>—</td>' : ''}
-                  ${showTemperature ? '<td data-temperature>—</td>' : ''}<td class="profit-sensitive"><div class="profit-value">${profit}</div></td></tr>`;
+                  ${!isCash ? '<td data-temperature>—</td>' : ''}<td class="profit-sensitive"><div class="profit-value">${profit}</div></td></tr>`;
               }).join('')}</tbody>`;
           }).join('') || empty}
         </table></div>`;
@@ -87,7 +87,8 @@
     target.querySelectorAll('[data-temperature-symbol]').forEach(row => {
         const {market, temperatureSymbol: symbol} = row.dataset;
         const longReturn = longReturns?.products?.[`${market}:${symbol}`];
-        row.querySelector('[data-return-30d]').innerHTML = change(longReturn?.cumulative ?? longReturn, percent);
+        const returnCell = row.querySelector('[data-return-30d]');
+        if (returnCell) returnCell.innerHTML = change(longReturn?.cumulative ?? longReturn, percent);
         const product = temperatures?.products?.[symbol];
         const pe = product?.pe;
         const rank = pe?.pe_percentile;
