@@ -15,7 +15,7 @@
   panel.dataset.v2Panel = 'take-profit';
   panel.className = 'tp-board';
   document.querySelector('.v2-footer').before(panel);
-  let data, category = '', request = 0;
+  let data, productType = 'funds', category = '', request = 0;
   const classes = {equity:'股票基金', bond:'债券基金', gold:'黄金基金', cash:'现金类基金', unknown:'未分类'};
   const percent = (v,signed=false) => Number.isFinite(v)
     ? (signed && v>0 ? '+' : '')+v.toFixed(2)+'%' : '—';
@@ -56,7 +56,7 @@
       '<div class="tp-scroll" tabindex="0" role="region" aria-labelledby="'+e(heading)+'"><table aria-labelledby="'+e(heading)+'"><thead><tr>'+
       '<th scope="col">交易笔数</th><th scope="col">仓位比例</th><th scope="col">持仓盈亏</th>'+
       levels.map((threshold,i)=>'<th scope="col">第 '+(i+1)+' 档<small>+'+threshold+'%</small></th>').join('')+
-      '</tr></thead><tbody>'+(body||'<tr><td class="tp-empty" colspan="'+(3+levels.length)+'">暂无逐笔申购记录</td></tr>')+'</tbody></table></div></section>';
+      '</tr></thead><tbody>'+(body||'<tr><td class="tp-empty" colspan="'+(3+levels.length)+'">暂无逐笔'+(productType==='stocks'?'买入':'申购')+'记录</td></tr>')+'</tbody></table></div></section>';
   }
   function render() {
     const groupKey=f=>f.asset_class+':'+(f.subgroup||'');
@@ -66,16 +66,27 @@
       return window.Neophyte2.sortSubgroups(distinct,assetClass,groupKey);
     });
     if(!groups.some(f=>groupKey(f)===category))category=groups.length?groupKey(groups[0]):'';
-    const sorted=window.Neophyte2.sortRows(data.funds.filter(f=>groupKey(f)===category),'global_weight');
+    const sorted=window.Neophyte2.sortRows((productType==='stocks' ? (data.stocks||[]) : data.funds.filter(f=>groupKey(f)===category)),'global_weight');
     const tabs=groups.map(f=>{
       const key=groupKey(f);
       return '<button type="button" data-category="'+e(key)+'" aria-pressed="'+(category===key)+'">'+e(f.category||f.subgroup||classes[f.asset_class])+'</button>';
     }).join('');
-    panel.innerHTML='<div class="tp-controls"><div class="allocation-range-tabs" role="group" aria-label="基金分类">'+tabs+'</div></div>'+
-      '<p class="tp-help">仓位比例按该笔占本基金当前直持份额计算，含未拆分的旧仓。盈亏按含申购费成本计算。档位按季末净值判断，赎回确认后记为已止盈。</p>'+
+    const productTabs=[['funds','基金'],['stocks','个股']].map(([key,label])=>
+      '<button type="button" data-product="'+key+'" aria-pressed="'+(productType===key)+'">'+label+'</button>').join('');
+    panel.innerHTML='<div class="tp-controls"><div class="allocation-range-tabs" role="group" aria-label="投资品类别">'+productTabs+'</div></div>'+
+      (productType==='funds'?'<div class="tp-controls"><div class="allocation-range-tabs" role="group" aria-label="基金分类">'+tabs+'</div></div>'+
+      '<p class="tp-help">仓位比例按该笔占本基金当前直持份额计算，含未拆分的旧仓。盈亏按含申购费成本计算。档位按季末净值判断，赎回确认后记为已止盈。</p>':'')+
+      (productType==='stocks'&&!sorted.length?'<p>暂无直持个股</p>':'')+
       sorted.map(fundTable).join('');
   }
   panel.addEventListener('click',ev=>{
+    const product=ev.target.closest('[data-product]');
+    if(product){
+      productType=product.dataset.product;
+      render();
+      panel.querySelector('[data-product][aria-pressed="true"]').focus();
+      return;
+    }
     const button=ev.target.closest('[data-category]');
     if(!button)return;
     category=button.dataset.category;
