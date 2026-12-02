@@ -34,8 +34,10 @@
     const sum = (rows, field) => rows.every(row => Number.isFinite(row[field]))
       ? rows.reduce((total, row) => total + row[field], 0) : null;
     target.innerHTML = renderClassTables(groups, 'holdings', (sections, labelledBy, assetClass) => {
-      const headings = assetClass === 'gold' ? columns.map(name => name === '温度' ? '黄金历史价格分位' : name) : columns;
-      const empty = `<tbody><tr><td colspan="${columns.length}">暂无持仓</td></tr></tbody>`;
+      const showPe = assetClass === 'equity';
+      const headings = columns.filter(name => showPe || name !== 'PE 分位')
+        .map(name => assetClass === 'gold' && name === '温度' ? '黄金历史价格分位' : name);
+      const empty = `<tbody><tr><td colspan="${headings.length}">暂无持仓</td></tr></tbody>`;
       const category = sections.length === 1 ? sections[0] : null;
       const summary = category ? `<div class="profit-summary"><span>总持仓占比 <b>${percent(category.totalWeight)}</b></span><span>${Number.isFinite(category.layer.holding_return) && (category.layer.status === 'partial' || category.layer.holding_return_coverage < 1 - 1e-8) ? '可比部分盈亏' : '持仓盈亏'} <b class="profit-sensitive"><span class="profit-value">${change(category.layer.holding_return, percent)}</span></b></span></div>` : '';
       const definitions = {
@@ -67,7 +69,7 @@
                   <td>${e(position.name)}<small>${e(position.symbol)} · ${[...new Set(positions.map(source))].join('／')}</small></td>
                   <td>${percent(globalWeight)}</td><td>${percent(weight)}</td>
                   <td>${change(wave.cumulative, percent)}${dateNote}</td><td data-return-30d>—</td>
-                  <td data-pe>—</td>
+                  ${showPe ? '<td data-pe>—</td>' : ''}
                   <td data-temperature>—</td><td class="profit-sensitive"><div class="profit-value">${profit}</div></td></tr>`;
               }).join('')}</tbody>`;
           }).join('') || empty}
@@ -87,8 +89,8 @@
         const product = temperatures?.products?.[symbol];
         const pe = product?.pe;
         const rank = pe?.pe_percentile;
-        if (Number.isFinite(rank) && rank >= 0 && rank <= 100) {
-          const cell = row.querySelector('[data-pe]');
+        const cell = row.querySelector('[data-pe]');
+        if (cell && Number.isFinite(rank) && rank >= 0 && rank <= 100) {
           const tone = rank < 30 ? 'low' : rank >= 70 ? 'high' : 'mid';
           cell.innerHTML = `<span class="pe-rank pe-${tone}" style="--rank:${rank}%"><span>${rank.toFixed(1)}%</span></span>`;
           cell.title = [pe.name, '估值日 ' + pe.valuation_date,
