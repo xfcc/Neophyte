@@ -80,7 +80,7 @@
       '<button type="button" data-product="'+key+'" aria-pressed="'+(productType===key)+'">'+label+'</button>').join('');
     panel.innerHTML='<div class="tp-controls"><div class="allocation-range-tabs" role="group" aria-label="投资品类别">'+productTabs+'</div></div>'+
       (productType==='funds'?'<div class="tp-controls"><div class="allocation-range-tabs" role="group" aria-label="基金分类">'+tabs+'</div></div>'+
-      '<p class="tp-help">仓位比例按该笔占本基金当前直持份额计算，含未拆分的旧仓。盈亏按含申购费成本计算。档位按季末净值判断，赎回确认后记为已止盈。</p>':'<p class="tp-help">按每笔成交价监控每日收盘涨幅，曾触及的档位标为已达成。</p>')+
+      '<p class="tp-help">仓位比例按该笔占本基金当前直持份额计算，含未拆分的旧仓。盈亏按含申购费成本计算。档位按季末净值判断，赎回确认后记为已止盈。</p>':'<p class="tp-help">持仓盈亏按原币收盘价相对该笔成交价计算，不含手续费和分红。按每日收盘涨幅监控，曾触及的档位标为已达成。</p>')+
       (productType==='stocks'&&!sorted.length?'<p>暂无直持个股</p>':'')+
       sorted.map(fundTable).join('');
   }
