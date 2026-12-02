@@ -17,8 +17,9 @@
   button.addEventListener('click', () => {
     if (!root.classList.contains('profit-locked')) {
       root.classList.add('profit-locked');
-      button.setAttribute('aria-label', '解锁持仓盈亏');
-      button.title = '解锁持仓盈亏';
+      window.NeophyteTakeProfitPrivacy?.lock();
+      button.setAttribute('aria-label', '解锁盈亏和交易日期');
+      button.title = '解锁盈亏和交易日期';
       button.setAttribute('aria-pressed', 'false');
       return;
     }
@@ -45,9 +46,10 @@
         input.select();
         return;
       }
+      await window.NeophyteTakeProfitPrivacy?.unlock(input.value);
       root.classList.remove('profit-locked');
-      button.setAttribute('aria-label', '隐藏持仓盈亏');
-      button.title = '隐藏持仓盈亏';
+      button.setAttribute('aria-label', '隐藏盈亏和交易日期');
+      button.title = '隐藏盈亏和交易日期';
       button.setAttribute('aria-pressed', 'true');
       dialog.close();
     } catch {
