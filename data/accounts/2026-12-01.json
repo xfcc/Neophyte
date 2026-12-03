@@ -6,10 +6,26 @@
       "account_id": "advisory-tiaa001001",
       "strategy_code": "TIAA001001",
       "name": "投顾服务产品",
-      "status": "missing",
+      "status": "estimated",
       "holding_return": null,
-      "daily_return": null,
-      "allocations": [],
+      "daily_return": -0.0024427840082060144,
+      "allocations": [
+        {
+          "bucket": "equity",
+          "name": "股票基金",
+          "weight": 0.5316739574902422
+        },
+        {
+          "bucket": "bond",
+          "name": "债券基金",
+          "weight": 0.26296709995987433
+        },
+        {
+          "bucket": "cash",
+          "name": "现金及货币基金",
+          "weight": 0.20535894254988352
+        }
+      ],
       "components": [
         {
           "asset_id": "tiaa001001-fund-000905",
@@ -19,7 +35,7 @@
           "status": "confirmed",
           "market_date": "2026-12-01",
           "value_type": "money_fund_income",
-          "account_weight": null,
+          "account_weight": 0.1849480501856525,
           "holding_return": null,
           "daily_return": 3.11e-05,
           "five_day_return": null,
@@ -46,7 +62,7 @@
           "status": "confirmed",
           "market_date": "2026-12-01",
           "value_type": "nav",
-          "account_weight": null,
+          "account_weight": 0.159544233762617,
           "holding_return": -0.11341610351511344,
           "daily_return": -0.007331808317203481,
           "five_day_return": 0.028752051547018542,
@@ -73,7 +89,7 @@
           "status": "confirmed",
           "market_date": "2026-12-01",
           "value_type": "nav",
-          "account_weight": null,
+          "account_weight": 0.1605402602562625,
           "holding_return": 0.01105587296876176,
           "daily_return": 0.000807932427469682,
           "five_day_return": -0.0007333528894101216,
@@ -100,7 +116,7 @@
           "status": "confirmed",
           "market_date": "2026-12-01",
           "value_type": "nav",
-          "account_weight": null,
+          "account_weight": 0.10242683970361184,
           "holding_return": 0.007968921207291535,
           "daily_return": 0.0003954522985665232,
           "five_day_return": 0.00039545229856630115,
@@ -127,7 +143,7 @@
           "status": "confirmed",
           "market_date": "2026-12-01",
           "value_type": "nav",
-          "account_weight": null,
+          "account_weight": 0.09176054794317598,
           "holding_return": -0.0368421052631579,
           "daily_return": 0.004752929607473533,
           "five_day_return": 0.00855474212387941,
@@ -154,7 +170,7 @@
           "status": "confirmed",
           "market_date": "2026-12-01",
           "value_type": "nav",
-          "account_weight": null,
+          "account_weight": 0.08214788587179594,
           "holding_return": -0.029946795034203166,
           "daily_return": 0.004196391103650887,
           "five_day_return": -0.006590213273830914,
@@ -178,26 +194,26 @@
           "symbol": "164906",
           "name": "交银中证海外中国互联网指数（LOF）A",
           "asset_bucket": "equity",
-          "status": "missing",
-          "market_date": "2026-11-30",
+          "status": "confirmed",
+          "market_date": "2026-12-01",
           "value_type": "nav",
-          "account_weight": null,
-          "holding_return": null,
-          "daily_return": null,
-          "five_day_return": null,
+          "account_weight": 0.052077637791164144,
+          "holding_return": -0.23127644916838896,
+          "daily_return": -0.01338890994063402,
+          "five_day_return": 0.03292779687913239,
           "volatility": {
             "basis": "historical_percentile",
             "return_window": "daily",
-            "percentile": null,
-            "level": "unavailable",
-            "description": "无法判断"
+            "percentile": 0.1986706056129985,
+            "level": "normal",
+            "description": "正常波动"
           },
           "five_day_volatility": {
             "basis": "historical_percentile",
             "return_window": "five_day",
-            "percentile": null,
-            "level": "unavailable",
-            "description": "无法判断"
+            "percentile": 0.7928994082840237,
+            "level": "normal",
+            "description": "正常波动"
           }
         },
         {
@@ -208,7 +224,7 @@
           "status": "confirmed",
           "market_date": "2026-12-01",
           "value_type": "nav",
-          "account_weight": null,
+          "account_weight": 0.053075003611348114,
           "holding_return": 0.0027784981291445465,
           "daily_return": 0.004751299183370472,
           "five_day_return": 0.008119180633147538,
@@ -235,7 +251,7 @@
           "status": "confirmed",
           "market_date": "2026-12-01",
           "value_type": "nav",
-          "account_weight": null,
+          "account_weight": 0.0393596635001388,
           "holding_return": -0.07043394286782345,
           "daily_return": -0.019710906701708275,
           "five_day_return": 0.04848910751932545,
@@ -262,7 +278,7 @@
           "status": "confirmed",
           "market_date": "2026-12-01",
           "value_type": "nav",
-          "account_weight": null,
+          "account_weight": 0.024856316703059687,
           "holding_return": -0.34771640998406794,
           "daily_return": -0.022483087942698043,
           "five_day_return": 0.0330109335576112,
@@ -289,7 +305,7 @@
           "status": "confirmed",
           "market_date": "2026-12-01",
           "value_type": "money_fund_income",
-          "account_weight": null,
+          "account_weight": 0.020410892364231017,
           "holding_return": null,
           "daily_return": 2.315e-05,
           "five_day_return": null,
@@ -316,7 +332,7 @@
           "status": "confirmed",
           "market_date": "2026-12-01",
           "value_type": "nav",
-          "account_weight": null,
+          "account_weight": 0.019773218078948707,
           "holding_return": -0.06597613150191395,
           "daily_return": -0.017527238275698798,
           "five_day_return": 0.02864228146311243,
@@ -343,7 +359,7 @@
           "status": "confirmed",
           "market_date": "2026-12-01",
           "value_type": "nav",
-          "account_weight": null,
+          "account_weight": 0.009079450227993774,
           "holding_return": -0.1336163331311906,
           "daily_return": -0.011455370185284752,
           "five_day_return": 0.06669985067197604,
@@ -366,7 +382,7 @@
     }
   ],
   "summary": {
-    "components_confirmed": 12,
+    "components_confirmed": 13,
     "components_total": 13
   }
 }
