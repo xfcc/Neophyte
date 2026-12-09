@@ -1,28 +1,28 @@
 {
   "schema_version": 2,
   "reference_date": "2026-12-07",
-  "generated_at": "2026-12-08T09:33:32+08:00",
+  "generated_at": "2026-12-09T09:45:38+08:00",
   "valuation_input_date": "2026-12-07",
   "configuration_versions": {
     "holdings": "9b0ae8b59500da27012ced100183dc122074d6d5caab86e8186d790eb74fd8f5",
     "allocation": "a41a6cc534189730b50348cff85ca8c81e19387d669d5b0778d678c90373447c"
   },
-  "status": "estimated",
+  "status": "complete",
   "coverage": {
     "configuration": "available",
-    "valuation": "estimated",
+    "valuation": "complete",
     "reconciliation": "confirmed",
     "calculation": "available",
     "classification": "complete",
     "cash_status": "recorded",
-    "account_source_status": "missing",
+    "account_source_status": "estimated",
     "valuation_basis": "configured_positions",
     "valued_positions": 34,
     "positions_total": 34,
-    "estimated_positions": 1,
+    "estimated_positions": 0,
     "direct_confirmed": 21,
     "direct_total": 21,
-    "advisory_confirmed": 12,
+    "advisory_confirmed": 13,
     "advisory_total": 13,
     "cash_date": "2026-11-25"
   },
@@ -122,15 +122,15 @@
       "id": "advisory",
       "name": "投顾全部持仓",
       "denominator_id": "advisory",
-      "status": "estimated",
+      "status": "complete",
       "target_version": null,
-      "holding_return": -0.056615976932498854,
+      "holding_return": -0.055904179377352634,
       "holding_return_coverage": 1.0,
       "children": [
         {
           "id": "advisory-tiaa001001:tiaa001001-fund-000905",
           "name": "鹏华安盈宝货币A",
-          "actual_weight": 0.1852228873298882,
+          "actual_weight": 0.1850832392184586,
           "target_weight": null,
           "delta_pp": null,
           "holding_return": 0.0,
@@ -140,7 +140,7 @@
         {
           "id": "advisory-tiaa001001:tiaa001001-fund-110020",
           "name": "易方达沪深300ETF联接A",
-          "actual_weight": 0.1564958144815953,
+          "actual_weight": 0.15637782504058165,
           "target_weight": null,
           "delta_pp": null,
           "holding_return": -0.13164649798313174,
@@ -150,7 +150,7 @@
         {
           "id": "advisory-tiaa001001:tiaa001001-fund-000191",
           "name": "富国信用债债券A",
-          "actual_weight": 0.16103841397856017,
+          "actual_weight": 0.1609169996614425,
           "target_weight": null,
           "delta_pp": null,
           "holding_return": 0.012688283742672736,
@@ -160,7 +160,7 @@
         {
           "id": "advisory-tiaa001001:tiaa001001-fund-007169",
           "name": "易方达中债1—3年国开行债券指数A",
-          "actual_weight": 0.10265000929105803,
+          "actual_weight": 0.10257261669588594,
           "target_weight": null,
           "delta_pp": null,
           "holding_return": 0.00866620181292939,
@@ -170,7 +170,7 @@
         {
           "id": "advisory-tiaa001001:tiaa001001-fund-009051",
           "name": "易方达中证红利ETF联接A",
-          "actual_weight": 0.09203181731569654,
+          "actual_weight": 0.0919624302671258,
           "target_weight": null,
           "delta_pp": null,
           "holding_return": -0.03542812254516882,
@@ -180,7 +180,7 @@
         {
           "id": "advisory-tiaa001001:tiaa001001-fund-000248",
           "name": "汇添富中证主要消费ETF联接A",
-          "actual_weight": 0.08657598230610422,
+          "actual_weight": 0.08651070866417747,
           "target_weight": null,
           "delta_pp": null,
           "holding_return": 0.020825943754750536,
@@ -190,17 +190,17 @@
         {
           "id": "advisory-tiaa001001:tiaa001001-fund-164906",
           "name": "交银中证海外中国互联网指数（LOF）A",
-          "actual_weight": 0.05060593329408963,
+          "actual_weight": 0.051321725442291195,
           "target_weight": null,
           "delta_pp": null,
-          "holding_return": -0.25410884755437463,
+          "holding_return": -0.24298789489223502,
           "holding_return_coverage": 1.0,
-          "status": "estimated"
+          "status": "complete"
         },
         {
           "id": "advisory-tiaa001001:tiaa001001-fund-090010",
           "name": "大成中证红利指数A",
-          "actual_weight": 0.05320296722154086,
+          "actual_weight": 0.053162855041010454,
           "target_weight": null,
           "delta_pp": null,
           "holding_return": 0.0037046641721928024,
@@ -210,7 +210,7 @@
         {
           "id": "advisory-tiaa001001:tiaa001001-fund-001717",
           "name": "工银前沿医疗股票A",
-          "actual_weight": 0.038889759413773206,
+          "actual_weight": 0.03886043862337643,
           "target_weight": null,
           "delta_pp": null,
           "holding_return": -0.08289461387495718,
@@ -220,7 +220,7 @@
         {
           "id": "advisory-tiaa001001:tiaa001001-fund-012348",
           "name": "天弘恒生科技ETF联接A",
-          "actual_weight": 0.024199100350238607,
+          "actual_weight": 0.024180855527954914,
           "target_weight": null,
           "delta_pp": null,
           "holding_return": -0.3659054699946893,
@@ -230,7 +230,7 @@
         {
           "id": "advisory-tiaa001001:tiaa001001-fund-000638",
           "name": "富国富钱包货币A",
-          "actual_weight": 0.020441223429430444,
+          "actual_weight": 0.020425811844564334,
           "target_weight": null,
           "delta_pp": null,
           "holding_return": 0.0,
@@ -240,7 +240,7 @@
         {
           "id": "advisory-tiaa001001:tiaa001001-fund-000968",
           "name": "广发中证养老产业指数A",
-          "actual_weight": 0.01985511567657871,
+          "actual_weight": 0.01984014598548696,
           "target_weight": null,
           "delta_pp": null,
           "holding_return": -0.06349921188921417,
@@ -250,7 +250,7 @@
         {
           "id": "advisory-tiaa001001:tiaa001001-fund-005313",
           "name": "万家中证1000指数增强A",
-          "actual_weight": 0.008790975911446034,
+          "actual_weight": 0.008784347987643777,
           "target_weight": null,
           "delta_pp": null,
           "holding_return": -0.1623879792466813,
@@ -294,15 +294,15 @@
       "id": "advisory_equity_funds",
       "name": "投顾股票基金",
       "denominator_id": "advisory_equity_funds",
-      "status": "estimated",
+      "status": "complete",
       "target_version": null,
-      "holding_return": -0.10599310507679707,
+      "holding_return": -0.10472193767048733,
       "holding_return_coverage": 1.0,
       "children": [
         {
           "id": "advisory-tiaa001001:tiaa001001-fund-110020",
           "name": "易方达沪深300ETF联接A",
-          "actual_weight": 0.294914843690461,
+          "actual_weight": 0.29449610659333975,
           "target_weight": null,
           "delta_pp": null,
           "holding_return": -0.13164649798313174,
@@ -312,7 +312,7 @@
         {
           "id": "advisory-tiaa001001:tiaa001001-fund-009051",
           "name": "易方达中证红利ETF联接A",
-          "actual_weight": 0.1734330666166135,
+          "actual_weight": 0.17318681635009214,
           "target_weight": null,
           "delta_pp": null,
           "holding_return": -0.03542812254516882,
@@ -322,7 +322,7 @@
         {
           "id": "advisory-tiaa001001:tiaa001001-fund-000248",
           "name": "汇添富中证主要消费ETF联接A",
-          "actual_weight": 0.16315159848671607,
+          "actual_weight": 0.16291994644137944,
           "target_weight": null,
           "delta_pp": null,
           "holding_return": 0.020825943754750536,
@@ -332,17 +332,17 @@
         {
           "id": "advisory-tiaa001001:tiaa001001-fund-164906",
           "name": "交银中证海外中国互联网指数（LOF）A",
-          "actual_weight": 0.09536639019180625,
+          "actual_weight": 0.09665084114378016,
           "target_weight": null,
           "delta_pp": null,
-          "holding_return": -0.25410884755437463,
+          "holding_return": -0.24298789489223502,
           "holding_return_coverage": 1.0,
-          "status": "estimated"
+          "status": "complete"
         },
         {
           "id": "advisory-tiaa001001:tiaa001001-fund-090010",
           "name": "大成中证红利指数A",
-          "actual_weight": 0.1002604754253968,
+          "actual_weight": 0.10011811982230041,
           "target_weight": null,
           "delta_pp": null,
           "holding_return": 0.0037046641721928024,
@@ -352,7 +352,7 @@
         {
           "id": "advisory-tiaa001001:tiaa001001-fund-001717",
           "name": "工银前沿医疗股票A",
-          "actual_weight": 0.0732873742129467,
+          "actual_weight": 0.07318331657397015,
           "target_weight": null,
           "delta_pp": null,
           "holding_return": -0.08289461387495718,
@@ -362,7 +362,7 @@
         {
           "id": "advisory-tiaa001001:tiaa001001-fund-012348",
           "name": "天弘恒生科技ETF联接A",
-          "actual_weight": 0.04560296977194689,
+          "actual_weight": 0.04553822004642118,
           "target_weight": null,
           "delta_pp": null,
           "holding_return": -0.3659054699946893,
@@ -372,7 +372,7 @@
         {
           "id": "advisory-tiaa001001:tiaa001001-fund-000968",
           "name": "广发中证养老产业指数A",
-          "actual_weight": 0.03741677281025861,
+          "actual_weight": 0.03736364631911916,
           "target_weight": null,
           "delta_pp": null,
           "holding_return": -0.06349921188921417,
@@ -382,7 +382,7 @@
         {
           "id": "advisory-tiaa001001:tiaa001001-fund-005313",
           "name": "万家中证1000指数增强A",
-          "actual_weight": 0.016566508793854143,
+          "actual_weight": 0.016542986709597664,
           "target_weight": null,
           "delta_pp": null,
           "holding_return": -0.1623879792466813,
@@ -776,15 +776,15 @@
       "id": "equity",
       "name": "股票",
       "denominator_id": "equity",
-      "status": "estimated",
+      "status": "complete",
       "target_version": null,
-      "holding_return": -0.08022258994484352,
+      "holding_return": -0.07997608820588739,
       "holding_return_coverage": 1.0,
       "children": [
         {
           "id": "direct_equity_funds",
           "name": "主动股票基金",
-          "actual_weight": 0.6896662626597555,
+          "actual_weight": 0.6894813594360184,
           "target_weight": null,
           "delta_pp": null,
           "holding_return": -0.05152784822664223,
@@ -794,17 +794,17 @@
         {
           "id": "advisory_equity_funds",
           "name": "投顾股票基金",
-          "actual_weight": 0.18860798414924998,
+          "actual_weight": 0.18882552270023945,
           "target_weight": null,
           "delta_pp": null,
-          "holding_return": -0.10599310507679707,
+          "holding_return": -0.10472193767048733,
           "holding_return_coverage": 1.0,
-          "status": "estimated"
+          "status": "complete"
         },
         {
           "id": "active_stocks",
           "name": "个股",
-          "actual_weight": 0.12172575319099449,
+          "actual_weight": 0.12169311786374208,
           "target_weight": null,
           "delta_pp": null,
           "holding_return": -0.18380435085276137,
@@ -817,27 +817,27 @@
       "id": "global",
       "name": "全账户",
       "denominator_id": "global",
-      "status": "estimated",
+      "status": "complete",
       "target_version": "a41a6cc534189730b50348cff85ca8c81e19387d669d5b0778d678c90373447c",
-      "holding_return": -0.05354478002304595,
+      "holding_return": -0.053383303777469956,
       "holding_return_coverage": 1.0,
       "children": [
         {
           "id": "equity",
           "name": "股票",
-          "actual_weight": 0.5515780480995768,
+          "actual_weight": 0.5516443691743782,
           "target_weight": 0.6,
-          "delta_pp": -4.84219519004232,
-          "holding_return": -0.08022258994484352,
+          "delta_pp": -4.835563082562178,
+          "holding_return": -0.07997608820588739,
           "holding_return_coverage": 1.0,
-          "status": "estimated"
+          "status": "complete"
         },
         {
           "id": "bond",
           "name": "债券",
-          "actual_weight": 0.22673991916923142,
+          "actual_weight": 0.22670638460412826,
           "target_weight": 0.2,
-          "delta_pp": 2.673991916923141,
+          "delta_pp": 2.6706384604128246,
           "holding_return": 0.004417826425022087,
           "holding_return_coverage": 1.0,
           "status": "complete"
@@ -845,9 +845,9 @@
         {
           "id": "cash",
           "name": "现金",
-          "actual_weight": 0.17367910137535406,
+          "actual_weight": 0.17365341444226579,
           "target_weight": 0.15,
-          "delta_pp": 2.3679101375354064,
+          "delta_pp": 2.365341444226579,
           "holding_return": 0.0,
           "holding_return_coverage": 1.0,
           "status": "complete"
@@ -855,9 +855,9 @@
         {
           "id": "gold",
           "name": "黄金",
-          "actual_weight": 0.0480029313558378,
+          "actual_weight": 0.04799583177922776,
           "target_weight": 0.05,
-          "delta_pp": -0.19970686441622004,
+          "delta_pp": -0.20041682207722414,
           "holding_return": -0.038211990055966275,
           "holding_return_coverage": 1.0,
           "status": "complete"
@@ -1288,15 +1288,15 @@
       "id": "profit:equity:overseas_theme",
       "name": "境外主题",
       "denominator_id": "profit:equity:overseas_theme",
-      "status": "estimated",
+      "status": "complete",
       "target_version": null,
-      "holding_return": -0.17302654127859307,
+      "holding_return": -0.16979244888217507,
       "holding_return_coverage": 1.0,
       "children": [
         {
           "id": "direct:fund-cn-013308",
           "name": "易方达恒生科技ETF联接（QDII）A",
-          "actual_weight": 0.6122750938795483,
+          "actual_weight": 0.6098899623266423,
           "target_weight": null,
           "delta_pp": null,
           "holding_return": -0.07198228957625426,
@@ -1306,17 +1306,17 @@
         {
           "id": "advisory-tiaa001001:tiaa001001-fund-164906",
           "name": "交银中证海外中国互联网指数（LOF）A",
-          "actual_weight": 0.26229759923484014,
+          "actual_weight": 0.26517133571425616,
           "target_weight": null,
           "delta_pp": null,
-          "holding_return": -0.25410884755437463,
+          "holding_return": -0.24298789489223502,
           "holding_return_coverage": 1.0,
-          "status": "estimated"
+          "status": "complete"
         },
         {
           "id": "advisory-tiaa001001:tiaa001001-fund-012348",
           "name": "天弘恒生科技ETF联接A",
-          "actual_weight": 0.12542730688561152,
+          "actual_weight": 0.12493870195910155,
           "target_weight": null,
           "delta_pp": null,
           "holding_return": -0.3659054699946893,
@@ -1362,8 +1362,8 @@
       "date_difference": false,
       "daily_return": -0.021576963182802555,
       "holding_return": -0.0832239000457694,
-      "class_weight": 0.11413209160115255,
-      "global_weight": 0.06295275631088582,
+      "class_weight": 0.1141014921752976,
+      "global_weight": 0.0629434456728973,
       "status": "confirmed",
       "holding_return_status": "calculated"
     },
@@ -1381,8 +1381,8 @@
       "date_difference": false,
       "daily_return": -0.004062288422478022,
       "holding_return": -0.08819109214289578,
-      "class_weight": 0.189034668333775,
-      "global_weight": 0.10426737338269448,
+      "class_weight": 0.18898398712539138,
+      "global_weight": 0.10425195236184534,
       "status": "confirmed",
       "holding_return_status": "calculated"
     },
@@ -1400,8 +1400,8 @@
       "date_difference": false,
       "daily_return": 0.004017725258493421,
       "holding_return": 0.02658925455205933,
-      "class_weight": 0.11935431919124259,
-      "global_weight": 0.06583322241175944,
+      "class_weight": 0.11932231965816364,
+      "global_weight": 0.06582348575625119,
       "status": "confirmed",
       "holding_return_status": "calculated"
     },
@@ -1419,8 +1419,8 @@
       "date_difference": false,
       "daily_return": -0.014623384809328788,
       "holding_return": -0.08120942849143035,
-      "class_weight": 0.041569586162745455,
-      "global_weight": 0.022928871195954312,
+      "class_weight": 0.041558441133755245,
+      "global_weight": 0.022925480043100945,
       "status": "confirmed",
       "holding_return_status": "calculated"
     },
@@ -1439,7 +1439,7 @@
       "daily_return": 0.0004940223298093294,
       "holding_return": 0.0026373414072830086,
       "class_weight": 0.28494468284035185,
-      "global_weight": 0.06460833435492366,
+      "global_weight": 0.06459877885890615,
       "status": "confirmed",
       "holding_return_status": "calculated"
     },
@@ -1458,7 +1458,7 @@
       "daily_return": 0.0008800234672925455,
       "holding_return": 0.0050813756535825596,
       "class_weight": 0.15661863045655336,
-      "global_weight": 0.035511695610114635,
+      "global_weight": 0.03550644347245522,
       "status": "confirmed",
       "holding_return_status": "calculated"
     },
@@ -1477,7 +1477,7 @@
       "daily_return": 9.846396218993192e-05,
       "holding_return": -0.0004920291281243207,
       "class_weight": 0.05496980029990904,
-      "global_weight": 0.01246384807675017,
+      "global_weight": 0.012462004688403304,
       "status": "confirmed",
       "holding_return_status": "calculated"
     },
@@ -1495,8 +1495,8 @@
       "date_difference": false,
       "daily_return": 0.01348314606741563,
       "holding_return": -0.0980000000000001,
-      "class_weight": 0.008729969010953324,
-      "global_weight": 0.004815259267031427,
+      "class_weight": 0.008727628459442183,
+      "global_weight": 0.004814547095897334,
       "status": "confirmed",
       "holding_return_status": "calculated"
     },
@@ -1514,8 +1514,8 @@
       "date_difference": false,
       "daily_return": 0.022571428571428465,
       "holding_return": 0.06835820895522379,
-      "class_weight": 0.01809043925035919,
-      "global_weight": 0.009978289170977093,
+      "class_weight": 0.01808558910657615,
+      "global_weight": 0.009976813393844207,
       "status": "confirmed",
       "holding_return_status": "calculated"
     },
@@ -1533,8 +1533,8 @@
       "date_difference": false,
       "daily_return": 0.007493755203996644,
       "holding_return": -0.052837573385518574,
-      "class_weight": 0.012491662975022645,
-      "global_weight": 0.006890127081280742,
+      "class_weight": 0.012488313893185566,
+      "global_weight": 0.0068891080396579745,
       "status": "confirmed",
       "holding_return_status": "calculated"
     },
@@ -1552,8 +1552,8 @@
       "date_difference": false,
       "daily_return": 0.0068195908245505255,
       "holding_return": 0.11538461538461546,
-      "class_weight": 0.010478543735246268,
-      "global_weight": 0.005779734700413184,
+      "class_weight": 0.010475734381473843,
+      "global_weight": 0.005778879884506483,
       "status": "confirmed",
       "holding_return_status": "calculated"
     },
@@ -1571,8 +1571,8 @@
       "date_difference": false,
       "daily_return": 0.07834669956816787,
       "holding_return": -0.06273458445040207,
-      "class_weight": 0.022557259173904526,
-      "global_weight": 0.01244208898561853,
+      "class_weight": 0.022551211451744182,
+      "global_weight": 0.012440248815415432,
       "status": "confirmed",
       "holding_return_status": "calculated"
     },
@@ -1590,8 +1590,8 @@
       "date_difference": false,
       "daily_return": 0.03571428571428581,
       "holding_return": -0.3160377358490566,
-      "class_weight": 0.0035084409827833484,
-      "global_weight": 0.0019351790291562,
+      "class_weight": 0.0035075003509399023,
+      "global_weight": 0.0019348928184731527,
       "status": "confirmed",
       "holding_return_status": "calculated"
     },
@@ -1609,8 +1609,8 @@
       "date_difference": false,
       "daily_return": 0.02724520686175591,
       "holding_return": -0.011612101440832795,
-      "class_weight": 0.013136893500591993,
-      "global_weight": 0.0072460220751485475,
+      "class_weight": 0.013133371428990603,
+      "global_weight": 0.007244950397078323,
       "status": "confirmed",
       "holding_return_status": "calculated"
     },
@@ -1628,8 +1628,8 @@
       "date_difference": false,
       "daily_return": 0.009552238805970115,
       "holding_return": -0.4302982932531955,
-      "class_weight": 0.032732544562133196,
-      "global_weight": 0.018054553038913845,
+      "class_weight": 0.032723768791389655,
+      "global_weight": 0.01805188279193435,
       "status": "confirmed",
       "holding_return_status": "calculated"
     },
@@ -1647,8 +1647,8 @@
       "date_difference": false,
       "daily_return": 0.00940552273001316,
       "holding_return": -0.07198228957625426,
-      "class_weight": 0.04198630877697269,
-      "global_weight": 0.02315872624210872,
+      "class_weight": 0.041975052022414694,
+      "global_weight": 0.023155301093966664,
       "status": "confirmed",
       "holding_return_status": "calculated"
     },
@@ -1667,7 +1667,7 @@
       "daily_return": 0.0006879606879606204,
       "holding_return": 0.0013703875649740383,
       "class_weight": 0.27547256609395593,
-      "global_weight": 0.06246062736948433,
+      "global_weight": 0.06245138951678251,
       "status": "confirmed",
       "holding_return_status": "calculated"
     },
@@ -1686,7 +1686,7 @@
       "daily_return": 0.03089659250498933,
       "holding_return": -0.038211990055966275,
       "class_weight": 1.0,
-      "global_weight": 0.0480029313558378,
+      "global_weight": 0.04799583177922776,
       "status": "confirmed",
       "holding_return_status": "calculated"
     },
@@ -1704,8 +1704,8 @@
       "date_difference": false,
       "daily_return": 0.0033787141011627497,
       "holding_return": -0.04280843046288247,
-      "class_weight": 0.10833048208134445,
-      "global_weight": 0.05975271585611414,
+      "class_weight": 0.10830143809811611,
+      "global_weight": 0.059743878500313236,
       "status": "confirmed",
       "holding_return_status": "calculated"
     },
@@ -1723,8 +1723,8 @@
       "date_difference": false,
       "daily_return": 0.015504822366011473,
       "holding_return": -0.020394988853376,
-      "class_weight": 0.03695570786381321,
-      "global_weight": 0.020383957209660273,
+      "class_weight": 0.03694579984033943,
+      "global_weight": 0.02038094244656689,
       "status": "confirmed",
       "holding_return_status": "calculated"
     },
@@ -1742,8 +1742,8 @@
       "date_difference": false,
       "daily_return": 0.004147291692849109,
       "holding_return": 0.01532103016380358,
-      "class_weight": 0.03830309864870961,
-      "global_weight": 0.02112714838882078,
+      "class_weight": 0.038292829382540264,
+      "global_weight": 0.021124023708633515,
       "status": "confirmed",
       "holding_return_status": "calculated"
     },
@@ -1762,7 +1762,7 @@
       "daily_return": 3.084e-05,
       "holding_return": 0.0,
       "class_weight": 0.9006086995248672,
-      "global_weight": 0.036312454218636,
+      "global_weight": 0.036307083649728185,
       "status": "confirmed",
       "holding_return_status": "calculated"
     },
@@ -1780,8 +1780,8 @@
       "date_difference": false,
       "daily_return": -0.002827407808458249,
       "holding_return": -0.13164649798313174,
-      "class_weight": 0.055623294164149004,
-      "global_weight": 0.030680588023929884,
+      "class_weight": 0.05560838126067281,
+      "global_weight": 0.030676050401352163,
       "status": "confirmed",
       "holding_return_status": "calculated"
     },
@@ -1800,7 +1800,7 @@
       "daily_return": 0.0008800234672925455,
       "holding_return": 0.012688283742672736,
       "class_weight": 0.1392394982057164,
-      "global_weight": 0.03157115256832849,
+      "global_weight": 0.03156648323231097,
       "status": "confirmed",
       "holding_return_status": "calculated"
     },
@@ -1819,7 +1819,7 @@
       "daily_return": 0.0004940223298093294,
       "holding_return": 0.00866620181292939,
       "class_weight": 0.08875482210351336,
-      "global_weight": 0.020124261189630135,
+      "global_weight": 0.020121284835270082,
       "status": "confirmed",
       "holding_return_status": "calculated"
     },
@@ -1837,8 +1837,8 @@
       "date_difference": false,
       "daily_return": 0.011699761061217728,
       "holding_return": -0.03542812254516882,
-      "class_weight": 0.03271086107938206,
-      "global_weight": 0.01804259290582197,
+      "class_weight": 0.03270209112209652,
+      "global_weight": 0.01803992442773197,
       "status": "confirmed",
       "holding_return_status": "calculated"
     },
@@ -1856,8 +1856,8 @@
       "date_difference": false,
       "daily_return": 0.02938020540595776,
       "holding_return": 0.020825943754750536,
-      "class_weight": 0.030771694101307336,
-      "global_weight": 0.01697299096911636,
+      "class_weight": 0.03076344404508849,
+      "global_weight": 0.016970480683884123,
       "status": "confirmed",
       "holding_return_status": "calculated"
     },
@@ -1871,16 +1871,14 @@
       "asset_class": "equity",
       "method": "advisory_equity_funds",
       "subgroup": "overseas_theme",
-      "market_date": "2026-12-04",
-      "date_difference": true,
-      "daily_return": null,
-      "holding_return": -0.25410884755437463,
-      "class_weight": 0.017986862609667382,
-      "global_weight": 0.009921158569675593,
-      "status": "estimated",
-      "holding_return_status": "calculated",
-      "valuation_market_date": "2026-12-04",
-      "valuation_lag_trading_days": 1
+      "market_date": "2026-12-07",
+      "date_difference": false,
+      "daily_return": 0.014909618683203618,
+      "holding_return": -0.24298789489223502,
+      "class_weight": 0.0182501455983921,
+      "global_weight": 0.010067590055965563,
+      "status": "confirmed",
+      "holding_return_status": "calculated"
     },
     {
       "id": "advisory-tiaa001001:tiaa001001-fund-090010",
@@ -1896,8 +1894,8 @@
       "date_difference": false,
       "daily_return": 0.011763387855702412,
       "holding_return": 0.0037046641721928024,
-      "class_weight": 0.018909926159829504,
-      "global_weight": 0.010430300160945883,
+      "class_weight": 0.01890485630721108,
+      "global_weight": 0.010428757531923722,
       "status": "confirmed",
       "holding_return_status": "calculated"
     },
@@ -1915,8 +1913,8 @@
       "date_difference": false,
       "daily_return": -0.004396347649644916,
       "holding_return": -0.08289461387495718,
-      "class_weight": 0.013822583913895603,
-      "global_weight": 0.007624233854919144,
+      "class_weight": 0.01381887800501701,
+      "global_weight": 0.007623106239775299,
       "status": "confirmed",
       "holding_return_status": "calculated"
     },
@@ -1934,8 +1932,8 @@
       "date_difference": false,
       "daily_return": 0.009298393913778513,
       "holding_return": -0.3659054699946893,
-      "class_weight": 0.008601084199906083,
-      "global_weight": 0.004744169234524307,
+      "class_weight": 0.008598778203104002,
+      "global_weight": 0.0047434675775217,
       "status": "confirmed",
       "holding_return_status": "calculated"
     },
@@ -1954,7 +1952,7 @@
       "daily_return": 2.406e-05,
       "holding_return": 0.0,
       "class_weight": 0.09939130047513285,
-      "global_weight": 0.0040074474631857605,
+      "global_weight": 0.00400685476645929,
       "status": "confirmed",
       "holding_return_status": "calculated"
     },
@@ -1972,8 +1970,8 @@
       "date_difference": false,
       "daily_return": 0.015504822366011473,
       "holding_return": -0.06349921188921417,
-      "class_weight": 0.007057102093113344,
-      "global_weight": 0.0038925425977588955,
+      "class_weight": 0.0070552100461945535,
+      "global_weight": 0.0038919668953257304,
       "status": "confirmed",
       "holding_return_status": "calculated"
     },
@@ -1991,8 +1989,8 @@
       "date_difference": false,
       "daily_return": -0.014742014742014753,
       "holding_return": -0.1623879792466813,
-      "class_weight": 0.003124575827999652,
-      "global_weight": 0.001723447436347167,
+      "class_weight": 0.0031237381124628936,
+      "global_weight": 0.0017231925405155558,
       "status": "confirmed",
       "holding_return_status": "calculated"
     }
@@ -2263,12 +2261,12 @@
       "cumulative": -0.027743562672297717
     },
     "tiaa001001-fund-164906": {
-      "window_start_date": null,
-      "window_end_date": "2026-12-04",
-      "positive_days": null,
-      "negative_days": null,
-      "largest_daily_return": null,
-      "cumulative": null
+      "window_start_date": "2026-12-01",
+      "window_end_date": "2026-12-07",
+      "positive_days": 1,
+      "negative_days": 4,
+      "largest_daily_return": -0.016353017521090085,
+      "cumulative": -0.028419856006062783
     }
   }
 }
