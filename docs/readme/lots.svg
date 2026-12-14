@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="700" height="260" viewBox="0 0 1120 416" role="img" aria-labelledby="title desc">
+  <title id="title">两笔达标，只有一笔卖出</title>
+  <desc id="desc">虚构示例。同一只基金分三次买入。以季末涨幅 10% 为示例档位，第一笔涨了 18%，已确认赎回。第二笔涨了 12%，已达标但未卖出。第三笔涨了 4%，还没达标。</desc>
+  <rect width="1120" height="416" fill="#080f1c"/>
+  <g font-family="'Helvetica Neue',Arial,'PingFang SC','Microsoft YaHei','Noto Sans CJK SC',sans-serif" font-weight="500" fill="#f0f6ff">
+    <text x="56" y="63" font-size="30" font-weight="550">两笔达标，只有一笔卖出</text>
+    <g transform="translate(913 41) scale(0.64)">
+      <path d="M0 36 9 0H19L10 36Z" fill="#68e4ff"/>
+      <path d="M9 0H19L33 36H23Z" fill="#3596ff"/>
+      <path d="M23 36 32 0H42L33 36Z" fill="#4dcfff"/>
+    </g>
+    <text x="1064" y="63" font-size="26" fill="#a5b7ce" text-anchor="end" letter-spacing="1">交易止盈</text>
+    <path d="M56 94H1064" stroke="#29405d" stroke-width="1.5"/>
+    <text x="55" y="152" font-size="27" fill="#a5b7ce">虚构示例</text>
+    <text x="470" y="152" font-size="27" fill="#a5b7ce" font-weight="550" text-anchor="middle">季末达标线 +10%</text>
+    <text x="963" y="152" font-size="27" fill="#a5b7ce" text-anchor="middle">执行情况</text>
+    <path d="M190 181V382M850 181V382" stroke="#29405d" stroke-width="1.5"/>
+    <g transform="translate(0 211)">
+      <text x="55" y="10" font-size="29">第一笔</text>
+      <rect x="190" y="-12" width="504" height="24" fill="#3982ff"/>
+      <text x="710" y="10" font-size="29" font-weight="600">+18%</text>
+      <text x="963" y="10" font-size="29" text-anchor="middle">已确认赎回</text>
+    </g>
+    <g transform="translate(0 282)">
+      <text x="55" y="10" font-size="29">第二笔</text>
+      <rect x="190" y="-12" width="336" height="24" fill="#61dcff"/>
+      <text x="542" y="10" font-size="29" fill="#61dcff" font-weight="600">+12%</text>
+      <text x="963" y="10" font-size="29" fill="#61dcff" font-weight="600" text-anchor="middle">达标，未卖出</text>
+    </g>
+    <g transform="translate(0 353)">
+      <text x="55" y="10" font-size="29">第三笔</text>
+      <rect x="190" y="-12" width="112" height="24" fill="#3c5270"/>
+      <text x="318" y="10" font-size="29" font-weight="600">+4%</text>
+      <text x="963" y="10" font-size="29" text-anchor="middle">尚未达标</text>
+    </g>
+    <path d="M470 174V383" stroke="#deebfa" stroke-width="2" stroke-dasharray="6 6"/>
+  </g>
+</svg>

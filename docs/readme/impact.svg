@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="700" height="260" viewBox="0 0 1120 416" role="img" aria-labelledby="title desc">
+  <title id="title">同跌 10%，基金 B 的损失是 A 的 20 倍</title>
+  <desc id="desc">假设没有买卖，每格代表期初总资产的百分之一。占比 1% 的基金下跌 10%，损失相当于期初总资产的 0.1%。占比 20% 的基金同样下跌 10%，损失相当于期初总资产的 2%。</desc>
+  <rect width="1120" height="416" fill="#080f1c"/>
+  <g font-family="'Helvetica Neue',Arial,'PingFang SC','Microsoft YaHei','Noto Sans CJK SC',sans-serif" font-weight="500" fill="#f0f6ff">
+    <text x="56" y="63" font-size="30" font-weight="550">同跌 10%，基金 B 的损失是 A 的 20 倍</text>
+    <g transform="translate(913 41) scale(0.64)">
+      <path d="M0 36 9 0H19L10 36Z" fill="#68e4ff"/>
+      <path d="M9 0H19L33 36H23Z" fill="#3596ff"/>
+      <path d="M23 36 32 0H42L33 36Z" fill="#4dcfff"/>
+    </g>
+    <text x="1064" y="63" font-size="26" fill="#a5b7ce" text-anchor="end" letter-spacing="1">持仓实盘</text>
+    <path d="M56 94H1064" stroke="#29405d" stroke-width="1.5"/>
+    <g transform="translate(75 0)">
+      <text x="0" y="164" font-size="29" font-weight="550">基金 A</text>
+      <text x="398" y="164" font-size="28" fill="#61dcff" font-weight="550" text-anchor="end">持仓占比 1%</text>
+      <path d="M0 212H400M0 232H400M0 252H400M0 272H400M0 292H400" stroke="#314661" stroke-width="16" stroke-dasharray="16 4"/>
+      <path d="M0 212H20" stroke="#61dcff" stroke-width="16" stroke-dasharray="16 4"/>
+      <text x="0" y="366" font-size="27" fill="#a5b7ce">损失占总资产</text>
+      <text x="398" y="366" font-size="36" font-weight="550" text-anchor="end">0.1%</text>
+    </g>
+    <path d="M560 141V373" stroke="#29405d" stroke-width="1.5"/>
+    <g transform="translate(645 0)">
+      <text x="0" y="164" font-size="29" font-weight="550">基金 B</text>
+      <text x="398" y="164" font-size="28" fill="#61dcff" font-weight="550" text-anchor="end">持仓占比 20%</text>
+      <path d="M0 212H400M0 232H400M0 252H400M0 272H400M0 292H400" stroke="#314661" stroke-width="16" stroke-dasharray="16 4"/>
+      <path d="M0 212H400" stroke="#61dcff" stroke-width="16" stroke-dasharray="16 4"/>
+      <text x="0" y="366" font-size="27" fill="#a5b7ce">损失占总资产</text>
+      <text x="398" y="366" font-size="36" font-weight="550" text-anchor="end">2.0%</text>
+    </g>
+  </g>
+</svg>
