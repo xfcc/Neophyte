@@ -364,10 +364,10 @@ body[data-view="allocation"] .v2-coverage strong { font-size: 14px; line-height:
 
 .allocation-history-badge{padding:3px 8px;border:1px solid var(--line);border-radius:5px;color:var(--muted)}
 
-.allocation-chart[data-vchart-section]{height:320px;position:relative}
+.allocation-chart[data-chart-section]{height:320px;position:relative}
 .allocation-chart[data-chart-type="heatmap"]{height:var(--heatmap-height,320px)}
-.allocation-chart[data-vchart-section] .allocation-chart-empty{display:grid;place-items:center;height:100%;color:var(--muted);font-size:16px}
-@media(max-width:600px){.allocation-chart[data-vchart-section]:not([data-chart-type="heatmap"]){height:240px}}
+.allocation-chart[data-chart-section] .allocation-chart-empty{display:grid;place-items:center;height:100%;color:var(--muted);font-size:16px}
+@media(max-width:600px){.allocation-chart[data-chart-section]:not([data-chart-type="heatmap"]){height:240px}}
 .allocation-chart-caption { margin-top: 12px; color: var(--muted); font-size: 12px; }
 body[data-view] .allocation-chart-caption + .allocation-chart { margin-top: 4px; }
 .allocation-comparison-label { margin: 12px 0 10px; color: var(--muted); font-size: 12px; }
