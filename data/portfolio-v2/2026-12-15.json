@@ -1,0 +1,2274 @@
+{
+  "schema_version": 2,
+  "reference_date": "2026-12-15",
+  "generated_at": "2026-12-16T09:33:35+08:00",
+  "valuation_input_date": "2026-12-15",
+  "configuration_versions": {
+    "holdings": "9b0ae8b59500da27012ced100183dc122074d6d5caab86e8186d790eb74fd8f5",
+    "allocation": "a41a6cc534189730b50348cff85ca8c81e19387d669d5b0778d678c90373447c"
+  },
+  "status": "estimated",
+  "coverage": {
+    "configuration": "available",
+    "valuation": "estimated",
+    "reconciliation": "confirmed",
+    "calculation": "available",
+    "classification": "complete",
+    "cash_status": "recorded",
+    "account_source_status": "missing",
+    "valuation_basis": "configured_positions",
+    "valued_positions": 34,
+    "positions_total": 34,
+    "estimated_positions": 1,
+    "direct_confirmed": 21,
+    "direct_total": 21,
+    "advisory_confirmed": 12,
+    "advisory_total": 13,
+    "cash_date": "2026-11-25"
+  },
+  "layers": {
+    "active_stocks": {
+      "id": "active_stocks",
+      "name": "个股",
+      "denominator_id": "active_stocks",
+      "status": "complete",
+      "target_version": null,
+      "holding_return": -0.1515319933964086,
+      "holding_return_coverage": 1.0,
+      "children": [
+        {
+          "id": "direct:stock-hk-03933",
+          "name": "联邦制药",
+          "actual_weight": 0.07024865063412544,
+          "target_weight": null,
+          "delta_pp": null,
+          "holding_return": -0.08200000000000005,
+          "holding_return_coverage": 1.0,
+          "status": "complete"
+        },
+        {
+          "id": "direct:stock-us-lkncy",
+          "name": "瑞幸咖啡",
+          "actual_weight": 0.14365007295248397,
+          "target_weight": null,
+          "delta_pp": null,
+          "holding_return": 0.07761194029850749,
+          "holding_return_coverage": 1.0,
+          "status": "complete"
+        },
+        {
+          "id": "direct:stock-hk-01810",
+          "name": "小米集团-W",
+          "actual_weight": 0.10243957187605221,
+          "target_weight": null,
+          "delta_pp": null,
+          "holding_return": -0.017612524461839526,
+          "holding_return_coverage": 1.0,
+          "status": "complete"
+        },
+        {
+          "id": "direct:stock-hk-02020",
+          "name": "安踏体育",
+          "actual_weight": 0.08402289585650297,
+          "target_weight": null,
+          "delta_pp": null,
+          "holding_return": 0.1311813186813187,
+          "holding_return_coverage": 1.0,
+          "status": "complete"
+        },
+        {
+          "id": "direct:stock-hk-02097",
+          "name": "蜜雪集团",
+          "actual_weight": 0.20712383556612146,
+          "target_weight": null,
+          "delta_pp": null,
+          "holding_return": 0.08847184986595166,
+          "holding_return_coverage": 1.0,
+          "status": "complete"
+        },
+        {
+          "id": "direct:stock-hk-02150",
+          "name": "奈雪的茶",
+          "actual_weight": 0.028313726290442712,
+          "target_weight": null,
+          "delta_pp": null,
+          "holding_return": -0.30188679245283023,
+          "holding_return_coverage": 1.0,
+          "status": "complete"
+        },
+        {
+          "id": "direct:stock-hk-09618",
+          "name": "京东集团-SW",
+          "actual_weight": 0.10784723851891152,
+          "target_weight": null,
+          "delta_pp": null,
+          "holding_return": 0.026253446735795494,
+          "holding_return_coverage": 1.0,
+          "status": "complete"
+        },
+        {
+          "id": "direct:stock-hk-09988",
+          "name": "阿里巴巴-W",
+          "actual_weight": 0.25635400830535976,
+          "target_weight": null,
+          "delta_pp": null,
+          "holding_return": -0.435688729272089,
+          "holding_return_coverage": 1.0,
+          "status": "complete"
+        }
+      ]
+    },
+    "advisory": {
+      "id": "advisory",
+      "name": "投顾全部持仓",
+      "denominator_id": "advisory",
+      "status": "estimated",
+      "target_version": null,
+      "holding_return": -0.04865316512315712,
+      "holding_return_coverage": 1.0,
+      "children": [
+        {
+          "id": "advisory-tiaa001001:tiaa001001-fund-000905",
+          "name": "鹏华安盈宝货币A",
+          "actual_weight": 0.18367256420847716,
+          "target_weight": null,
+          "delta_pp": null,
+          "holding_return": 0.0,
+          "holding_return_coverage": 1.0,
+          "status": "complete"
+        },
+        {
+          "id": "advisory-tiaa001001:tiaa001001-fund-110020",
+          "name": "易方达沪深300ETF联接A",
+          "actual_weight": 0.1550735930991494,
+          "target_weight": null,
+          "delta_pp": null,
+          "holding_return": -0.1322751322751322,
+          "holding_return_coverage": 1.0,
+          "status": "complete"
+        },
+        {
+          "id": "advisory-tiaa001001:tiaa001001-fund-000191",
+          "name": "富国信用债债券A",
+          "actual_weight": 0.15997133156406174,
+          "target_weight": null,
+          "delta_pp": null,
+          "holding_return": 0.014469095496030407,
+          "holding_return_coverage": 1.0,
+          "status": "complete"
+        },
+        {
+          "id": "advisory-tiaa001001:tiaa001001-fund-007169",
+          "name": "易方达中债1—3年国开行债券指数A",
+          "actual_weight": 0.10199187296535653,
+          "target_weight": null,
+          "delta_pp": null,
+          "holding_return": 0.01065843211475238,
+          "holding_return_coverage": 1.0,
+          "status": "complete"
+        },
+        {
+          "id": "advisory-tiaa001001:tiaa001001-fund-009051",
+          "name": "易方达中证红利ETF联接A",
+          "actual_weight": 0.09301553573161103,
+          "target_weight": null,
+          "delta_pp": null,
+          "holding_return": -0.016889238020424066,
+          "holding_return_coverage": 1.0,
+          "status": "complete"
+        },
+        {
+          "id": "advisory-tiaa001001:tiaa001001-fund-000248",
+          "name": "汇添富中证主要消费ETF联接A",
+          "actual_weight": 0.0866567534114322,
+          "target_weight": null,
+          "delta_pp": null,
+          "holding_return": 0.030402837598175934,
+          "holding_return_coverage": 1.0,
+          "status": "complete"
+        },
+        {
+          "id": "advisory-tiaa001001:tiaa001001-fund-164906",
+          "name": "交银中证海外中国互联网指数（LOF）A",
+          "actual_weight": 0.052804369647462046,
+          "target_weight": null,
+          "delta_pp": null,
+          "holding_return": -0.21513630548174392,
+          "holding_return_coverage": 1.0,
+          "status": "estimated"
+        },
+        {
+          "id": "advisory-tiaa001001:tiaa001001-fund-090010",
+          "name": "大成中证红利指数A",
+          "actual_weight": 0.053871500358574805,
+          "target_weight": null,
+          "delta_pp": null,
+          "holding_return": 0.024895343237135645,
+          "holding_return_coverage": 1.0,
+          "status": "complete"
+        },
+        {
+          "id": "advisory-tiaa001001:tiaa001001-fund-001717",
+          "name": "工银前沿医疗股票A",
+          "actual_weight": 0.038564250541330766,
+          "target_weight": null,
+          "delta_pp": null,
+          "holding_return": -0.08289461387495718,
+          "holding_return_coverage": 1.0,
+          "status": "complete"
+        },
+        {
+          "id": "advisory-tiaa001001:tiaa001001-fund-012348",
+          "name": "天弘恒生科技ETF联接A",
+          "actual_weight": 0.02459948135798441,
+          "target_weight": null,
+          "delta_pp": null,
+          "holding_return": -0.3499734466277218,
+          "holding_return_coverage": 1.0,
+          "status": "complete"
+        },
+        {
+          "id": "advisory-tiaa001001:tiaa001001-fund-000638",
+          "name": "富国富钱包货币A",
+          "actual_weight": 0.02027012955561487,
+          "target_weight": null,
+          "delta_pp": null,
+          "holding_return": 0.0,
+          "holding_return_coverage": 1.0,
+          "status": "complete"
+        },
+        {
+          "id": "advisory-tiaa001001:tiaa001001-fund-000968",
+          "name": "广发中证养老产业指数A",
+          "actual_weight": 0.020451110124976312,
+          "target_weight": null,
+          "delta_pp": null,
+          "holding_return": -0.027246115739698255,
+          "holding_return_coverage": 1.0,
+          "status": "complete"
+        },
+        {
+          "id": "advisory-tiaa001001:tiaa001001-fund-005313",
+          "name": "万家中证1000指数增强A",
+          "actual_weight": 0.00905750743396877,
+          "target_weight": null,
+          "delta_pp": null,
+          "holding_return": -0.1297082406845899,
+          "holding_return_coverage": 1.0,
+          "status": "complete"
+        }
+      ]
+    },
+    "advisory_bond_funds": {
+      "id": "advisory_bond_funds",
+      "name": "投顾债券基金",
+      "denominator_id": "advisory_bond_funds",
+      "status": "complete",
+      "target_version": null,
+      "holding_return": 0.012982053591736207,
+      "holding_return_coverage": 1.0,
+      "children": [
+        {
+          "id": "advisory-tiaa001001:tiaa001001-fund-000191",
+          "name": "富国信用债债券A",
+          "actual_weight": 0.6106633633965074,
+          "target_weight": null,
+          "delta_pp": null,
+          "holding_return": 0.014469095496030407,
+          "holding_return_coverage": 1.0,
+          "status": "complete"
+        },
+        {
+          "id": "advisory-tiaa001001:tiaa001001-fund-007169",
+          "name": "易方达中债1—3年国开行债券指数A",
+          "actual_weight": 0.3893366366034926,
+          "target_weight": null,
+          "delta_pp": null,
+          "holding_return": 0.01065843211475238,
+          "holding_return_coverage": 1.0,
+          "status": "complete"
+        }
+      ]
+    },
+    "advisory_equity_funds": {
+      "id": "advisory_equity_funds",
+      "name": "投顾股票基金",
+      "denominator_id": "advisory_equity_funds",
+      "status": "estimated",
+      "target_version": null,
+      "holding_return": -0.09259134733437024,
+      "holding_return_coverage": 1.0,
+      "children": [
+        {
+          "id": "advisory-tiaa001001:tiaa001001-fund-110020",
+          "name": "易方达沪深300ETF联接A",
+          "actual_weight": 0.29034882168455356,
+          "target_weight": null,
+          "delta_pp": null,
+          "holding_return": -0.1322751322751322,
+          "holding_return_coverage": 1.0,
+          "status": "complete"
+        },
+        {
+          "id": "advisory-tiaa001001:tiaa001001-fund-009051",
+          "name": "易方达中证红利ETF联接A",
+          "actual_weight": 0.174155706708642,
+          "target_weight": null,
+          "delta_pp": null,
+          "holding_return": -0.016889238020424066,
+          "holding_return_coverage": 1.0,
+          "status": "complete"
+        },
+        {
+          "id": "advisory-tiaa001001:tiaa001001-fund-000248",
+          "name": "汇添富中证主要消费ETF联接A",
+          "actual_weight": 0.16224997268188188,
+          "target_weight": null,
+          "delta_pp": null,
+          "holding_return": 0.030402837598175934,
+          "holding_return_coverage": 1.0,
+          "status": "complete"
+        },
+        {
+          "id": "advisory-tiaa001001:tiaa001001-fund-164906",
+          "name": "交银中证海外中国互联网指数（LOF）A",
+          "actual_weight": 0.0988671649410586,
+          "target_weight": null,
+          "delta_pp": null,
+          "holding_return": -0.21513630548174392,
+          "holding_return_coverage": 1.0,
+          "status": "estimated"
+        },
+        {
+          "id": "advisory-tiaa001001:tiaa001001-fund-090010",
+          "name": "大成中证红利指数A",
+          "actual_weight": 0.10086518496731081,
+          "target_weight": null,
+          "delta_pp": null,
+          "holding_return": 0.024895343237135645,
+          "holding_return_coverage": 1.0,
+          "status": "complete"
+        },
+        {
+          "id": "advisory-tiaa001001:tiaa001001-fund-001717",
+          "name": "工银前沿医疗股票A",
+          "actual_weight": 0.0722049736518597,
+          "target_weight": null,
+          "delta_pp": null,
+          "holding_return": -0.08289461387495718,
+          "holding_return_coverage": 1.0,
+          "status": "complete"
+        },
+        {
+          "id": "advisory-tiaa001001:tiaa001001-fund-012348",
+          "name": "天弘恒生科技ETF联接A",
+          "actual_weight": 0.04605832807249948,
+          "target_weight": null,
+          "delta_pp": null,
+          "holding_return": -0.3499734466277218,
+          "holding_return_coverage": 1.0,
+          "status": "complete"
+        },
+        {
+          "id": "advisory-tiaa001001:tiaa001001-fund-000968",
+          "name": "广发中证养老产业指数A",
+          "actual_weight": 0.03829121134203271,
+          "target_weight": null,
+          "delta_pp": null,
+          "holding_return": -0.027246115739698255,
+          "holding_return_coverage": 1.0,
+          "status": "complete"
+        },
+        {
+          "id": "advisory-tiaa001001:tiaa001001-fund-005313",
+          "name": "万家中证1000指数增强A",
+          "actual_weight": 0.016958635950161276,
+          "target_weight": null,
+          "delta_pp": null,
+          "holding_return": -0.1297082406845899,
+          "holding_return_coverage": 1.0,
+          "status": "complete"
+        }
+      ]
+    },
+    "bond": {
+      "id": "bond",
+      "name": "债券",
+      "denominator_id": "bond",
+      "status": "complete",
+      "target_version": null,
+      "holding_return": 0.006458941427670348,
+      "holding_return_coverage": 1.0,
+      "children": [
+        {
+          "id": "direct_bond_funds",
+          "name": "主动债券基金",
+          "actual_weight": 0.7720487545064069,
+          "target_weight": null,
+          "delta_pp": null,
+          "holding_return": 0.004548993791225147,
+          "holding_return_coverage": 1.0,
+          "status": "complete"
+        },
+        {
+          "id": "advisory_bond_funds",
+          "name": "投顾债券基金",
+          "actual_weight": 0.22795124549359308,
+          "target_weight": null,
+          "delta_pp": null,
+          "holding_return": 0.012982053591736207,
+          "holding_return_coverage": 1.0,
+          "status": "complete"
+        }
+      ]
+    },
+    "direct_bond_funds": {
+      "id": "direct_bond_funds",
+      "name": "主动债券基金",
+      "denominator_id": "direct_bond_funds",
+      "status": "complete",
+      "target_version": "a41a6cc534189730b50348cff85ca8c81e19387d669d5b0778d678c90373447c",
+      "holding_return": 0.004548993791225147,
+      "holding_return_coverage": 1.0,
+      "children": [
+        {
+          "id": "direct_bond_funds:credit",
+          "name": "信用债",
+          "actual_weight": 0.2738821649513949,
+          "target_weight": 0.2,
+          "delta_pp": 7.388216495139488,
+          "holding_return": 0.005010842966951829,
+          "holding_return_coverage": 1.0,
+          "status": "complete"
+        },
+        {
+          "id": "direct_bond_funds:medium_rate",
+          "name": "中期利率债",
+          "actual_weight": 0.35706281682580615,
+          "target_weight": 0.4,
+          "delta_pp": -4.293718317419387,
+          "holding_return": 0.004124106957217039,
+          "holding_return_coverage": 1.0,
+          "status": "complete"
+        },
+        {
+          "id": "direct_bond_funds:short_rate",
+          "name": "短期利率债",
+          "actual_weight": 0.36905501822279896,
+          "target_weight": 0.4,
+          "delta_pp": -3.0944981777201064,
+          "holding_return": 0.004617664025112863,
+          "holding_return_coverage": 1.0,
+          "status": "complete"
+        },
+        {
+          "id": "direct_bond_funds:unclassified",
+          "name": "待分类",
+          "actual_weight": 0.0,
+          "target_weight": null,
+          "delta_pp": null,
+          "holding_return": null,
+          "holding_return_coverage": 0,
+          "status": "complete"
+        }
+      ]
+    },
+    "direct_bond_funds:credit": {
+      "id": "direct_bond_funds:credit",
+      "name": "主动债券基金 · 信用债",
+      "denominator_id": "direct_bond_funds:credit",
+      "status": "complete",
+      "target_version": null,
+      "holding_return": 0.005010842966951829,
+      "holding_return_coverage": 1.0,
+      "children": [
+        {
+          "id": "direct:fund-cn-000191",
+          "name": "富国信用债A",
+          "actual_weight": 0.7404851074779731,
+          "target_weight": null,
+          "delta_pp": null,
+          "holding_return": 0.006848810663524335,
+          "holding_return_coverage": 1.0,
+          "status": "complete"
+        },
+        {
+          "id": "direct:fund-cn-006662",
+          "name": "易方达安悦超短债A",
+          "actual_weight": 0.25951489252202686,
+          "target_weight": null,
+          "delta_pp": null,
+          "holding_return": -0.00019681165124970404,
+          "holding_return_coverage": 1.0,
+          "status": "complete"
+        }
+      ]
+    },
+    "direct_bond_funds:medium_rate": {
+      "id": "direct_bond_funds:medium_rate",
+      "name": "主动债券基金 · 中期利率债",
+      "denominator_id": "direct_bond_funds:medium_rate",
+      "status": "complete",
+      "target_version": null,
+      "holding_return": 0.004124106957217039,
+      "holding_return_coverage": 1.0,
+      "children": [
+        {
+          "id": "direct:fund-cn-007171",
+          "name": "易方达中债3-5年国开行债券指数A",
+          "actual_weight": 1.0,
+          "target_weight": null,
+          "delta_pp": null,
+          "holding_return": 0.004124106957217039,
+          "holding_return_coverage": 1.0,
+          "status": "complete"
+        }
+      ]
+    },
+    "direct_bond_funds:short_rate": {
+      "id": "direct_bond_funds:short_rate",
+      "name": "主动债券基金 · 短期利率债",
+      "denominator_id": "direct_bond_funds:short_rate",
+      "status": "complete",
+      "target_version": null,
+      "holding_return": 0.004617664025112863,
+      "holding_return_coverage": 1.0,
+      "children": [
+        {
+          "id": "direct:fund-cn-007169",
+          "name": "易方达中债1—3年国开行债券指数A",
+          "actual_weight": 1.0,
+          "target_weight": null,
+          "delta_pp": null,
+          "holding_return": 0.004617664025112863,
+          "holding_return_coverage": 1.0,
+          "status": "complete"
+        }
+      ]
+    },
+    "direct_bond_funds:unclassified": {
+      "id": "direct_bond_funds:unclassified",
+      "name": "主动债券基金 · 待分类",
+      "denominator_id": "direct_bond_funds:unclassified",
+      "status": "complete",
+      "target_version": null,
+      "holding_return": null,
+      "holding_return_coverage": 0,
+      "children": []
+    },
+    "direct_equity_funds": {
+      "id": "direct_equity_funds",
+      "name": "主动股票基金",
+      "denominator_id": "direct_equity_funds",
+      "status": "complete",
+      "target_version": "a41a6cc534189730b50348cff85ca8c81e19387d669d5b0778d678c90373447c",
+      "holding_return": -0.04332208992208119,
+      "holding_return_coverage": 1.0,
+      "children": [
+        {
+          "id": "direct_equity_funds:cn_broad",
+          "name": "A股宽基",
+          "actual_weight": 0.5024764080109887,
+          "target_weight": 0.55,
+          "delta_pp": -4.752359198901135,
+          "holding_return": -0.0734360956497279,
+          "holding_return_coverage": 1.0,
+          "status": "complete"
+        },
+        {
+          "id": "direct_equity_funds:cn_dividend",
+          "name": "A股红利",
+          "actual_weight": 0.1708031749656099,
+          "target_weight": 0.15,
+          "delta_pp": 2.0803174965609905,
+          "holding_return": 0.02448634982725211,
+          "holding_return_coverage": 1.0,
+          "status": "complete"
+        },
+        {
+          "id": "direct_equity_funds:hk_broad",
+          "name": "境外宽基",
+          "actual_weight": 0.20955155600803607,
+          "target_weight": 0.3,
+          "delta_pp": -9.044844399196391,
+          "holding_return": -0.03447231268616082,
+          "holding_return_coverage": 1.0,
+          "status": "complete"
+        },
+        {
+          "id": "direct_equity_funds:cn_theme",
+          "name": "A股主题",
+          "actual_weight": 0.055209265513598844,
+          "target_weight": null,
+          "delta_pp": null,
+          "holding_return": 0.017526724730323528,
+          "holding_return_coverage": 1.0,
+          "status": "complete"
+        },
+        {
+          "id": "direct_equity_funds:overseas_theme",
+          "name": "境外主题",
+          "actual_weight": 0.06195959550176645,
+          "target_weight": null,
+          "delta_pp": null,
+          "holding_return": -0.04781458429942041,
+          "holding_return_coverage": 1.0,
+          "status": "complete"
+        },
+        {
+          "id": "direct_equity_funds:unclassified",
+          "name": "待分类",
+          "actual_weight": 0.0,
+          "target_weight": null,
+          "delta_pp": null,
+          "holding_return": null,
+          "holding_return_coverage": 0,
+          "status": "complete"
+        }
+      ]
+    },
+    "direct_equity_funds:cn_broad": {
+      "id": "direct_equity_funds:cn_broad",
+      "name": "主动股票基金 · A股宽基",
+      "denominator_id": "direct_equity_funds:cn_broad",
+      "status": "complete",
+      "target_version": null,
+      "holding_return": -0.0734360956497279,
+      "holding_return_coverage": 1.0,
+      "children": [
+        {
+          "id": "direct:fund-cn-002656",
+          "name": "南方创业板ETF联接A",
+          "actual_weight": 0.33078149890566233,
+          "target_weight": null,
+          "delta_pp": null,
+          "holding_return": -0.07172474089730255,
+          "holding_return_coverage": 1.0,
+          "status": "complete"
+        },
+        {
+          "id": "direct:fund-cn-022444",
+          "name": "景顺长城中证A500ETF联接A",
+          "actual_weight": 0.5440750985693967,
+          "target_weight": null,
+          "delta_pp": null,
+          "holding_return": -0.08314368923448989,
+          "holding_return_coverage": 1.0,
+          "status": "complete"
+        },
+        {
+          "id": "direct:fund-cn-019923",
+          "name": "华泰柏瑞中证2000指数增强A",
+          "actual_weight": 0.12514340252494088,
+          "target_weight": null,
+          "delta_pp": null,
+          "holding_return": -0.03366247190277599,
+          "holding_return_coverage": 1.0,
+          "status": "complete"
+        }
+      ]
+    },
+    "direct_equity_funds:cn_dividend": {
+      "id": "direct_equity_funds:cn_dividend",
+      "name": "主动股票基金 · A股红利",
+      "denominator_id": "direct_equity_funds:cn_dividend",
+      "status": "complete",
+      "target_version": null,
+      "holding_return": 0.02448634982725211,
+      "holding_return_coverage": 1.0,
+      "children": [
+        {
+          "id": "direct:fund-cn-007466",
+          "name": "华泰柏瑞中证红利低波ETF联接A",
+          "actual_weight": 1.0,
+          "target_weight": null,
+          "delta_pp": null,
+          "holding_return": 0.02448634982725211,
+          "holding_return_coverage": 1.0,
+          "status": "complete"
+        }
+      ]
+    },
+    "direct_equity_funds:cn_theme": {
+      "id": "direct_equity_funds:cn_theme",
+      "name": "主动股票基金 · A股主题",
+      "denominator_id": "direct_equity_funds:cn_theme",
+      "status": "complete",
+      "target_version": null,
+      "holding_return": 0.017526724730323528,
+      "holding_return_coverage": 1.0,
+      "children": [
+        {
+          "id": "direct:fund-cn-000968",
+          "name": "广发中证养老产业指数A",
+          "actual_weight": 1.0,
+          "target_weight": null,
+          "delta_pp": null,
+          "holding_return": 0.017526724730323528,
+          "holding_return_coverage": 1.0,
+          "status": "complete"
+        }
+      ]
+    },
+    "direct_equity_funds:hk_broad": {
+      "id": "direct_equity_funds:hk_broad",
+      "name": "主动股票基金 · 境外宽基",
+      "denominator_id": "direct_equity_funds:hk_broad",
+      "status": "complete",
+      "target_version": null,
+      "holding_return": -0.03447231268616082,
+      "holding_return_coverage": 1.0,
+      "children": [
+        {
+          "id": "direct:fund-cn-501302",
+          "name": "南方恒生指数ETF联接A",
+          "actual_weight": 0.7360872490343103,
+          "target_weight": null,
+          "delta_pp": null,
+          "holding_return": -0.052383190146278284,
+          "holding_return_coverage": 1.0,
+          "status": "complete"
+        },
+        {
+          "id": "direct:fund-cn-005554",
+          "name": "南方恒生中国企业ETF联接A",
+          "actual_weight": 0.2639127509656898,
+          "target_weight": null,
+          "delta_pp": null,
+          "holding_return": 0.019260323272073616,
+          "holding_return_coverage": 1.0,
+          "status": "complete"
+        }
+      ]
+    },
+    "direct_equity_funds:overseas_theme": {
+      "id": "direct_equity_funds:overseas_theme",
+      "name": "主动股票基金 · 境外主题",
+      "denominator_id": "direct_equity_funds:overseas_theme",
+      "status": "complete",
+      "target_version": null,
+      "holding_return": -0.04781458429942041,
+      "holding_return_coverage": 1.0,
+      "children": [
+        {
+          "id": "direct:fund-cn-013308",
+          "name": "易方达恒生科技ETF联接（QDII）A",
+          "actual_weight": 1.0,
+          "target_weight": null,
+          "delta_pp": null,
+          "holding_return": -0.04781458429942041,
+          "holding_return_coverage": 1.0,
+          "status": "complete"
+        }
+      ]
+    },
+    "direct_equity_funds:unclassified": {
+      "id": "direct_equity_funds:unclassified",
+      "name": "主动股票基金 · 待分类",
+      "denominator_id": "direct_equity_funds:unclassified",
+      "status": "complete",
+      "target_version": null,
+      "holding_return": null,
+      "holding_return_coverage": 0,
+      "children": []
+    },
+    "equity": {
+      "id": "equity",
+      "name": "股票",
+      "denominator_id": "equity",
+      "status": "estimated",
+      "target_version": null,
+      "holding_return": -0.06769333740393707,
+      "holding_return_coverage": 1.0,
+      "children": [
+        {
+          "id": "direct_equity_funds",
+          "name": "主动股票基金",
+          "actual_weight": 0.6861860342036281,
+          "target_weight": null,
+          "delta_pp": null,
+          "holding_return": -0.04332208992208119,
+          "holding_return_coverage": 1.0,
+          "status": "complete"
+        },
+        {
+          "id": "advisory_equity_funds",
+          "name": "投顾股票基金",
+          "actual_weight": 0.18892942972065377,
+          "target_weight": null,
+          "delta_pp": null,
+          "holding_return": -0.09259134733437024,
+          "holding_return_coverage": 1.0,
+          "status": "estimated"
+        },
+        {
+          "id": "active_stocks",
+          "name": "个股",
+          "actual_weight": 0.12488453607571819,
+          "target_weight": null,
+          "delta_pp": null,
+          "holding_return": -0.15141941574615,
+          "holding_return_coverage": 1.0,
+          "status": "complete"
+        }
+      ]
+    },
+    "global": {
+      "id": "global",
+      "name": "全账户",
+      "denominator_id": "global",
+      "status": "estimated",
+      "target_version": "a41a6cc534189730b50348cff85ca8c81e19387d669d5b0778d678c90373447c",
+      "holding_return": -0.04545582262583394,
+      "holding_return_coverage": 1.0,
+      "children": [
+        {
+          "id": "equity",
+          "name": "股票",
+          "actual_weight": 0.5548948374777938,
+          "target_weight": 0.6,
+          "delta_pp": -4.51051625222062,
+          "holding_return": -0.06769333740393707,
+          "holding_return_coverage": 1.0,
+          "status": "estimated"
+        },
+        {
+          "id": "bond",
+          "name": "债券",
+          "actual_weight": 0.22557493509740226,
+          "target_weight": 0.2,
+          "delta_pp": 2.5574935097402247,
+          "holding_return": 0.006458941427670348,
+          "holding_return_coverage": 1.0,
+          "status": "complete"
+        },
+        {
+          "id": "cash",
+          "name": "现金",
+          "actual_weight": 0.17243632816034343,
+          "target_weight": 0.15,
+          "delta_pp": 2.243632816034344,
+          "holding_return": 0.0,
+          "holding_return_coverage": 1.0,
+          "status": "complete"
+        },
+        {
+          "id": "gold",
+          "name": "黄金",
+          "actual_weight": 0.04709389926446051,
+          "target_weight": 0.05,
+          "delta_pp": -0.2906100735539492,
+          "holding_return": -0.04962490434905719,
+          "holding_return_coverage": 1.0,
+          "status": "complete"
+        }
+      ]
+    },
+    "gold": {
+      "id": "gold",
+      "name": "黄金",
+      "denominator_id": "gold",
+      "status": "complete",
+      "target_version": null,
+      "holding_return": -0.04962490434905719,
+      "holding_return_coverage": 1.0,
+      "children": [
+        {
+          "id": "direct:fund-cn-000216",
+          "name": "华安黄金ETF联接A",
+          "actual_weight": 1.0,
+          "target_weight": null,
+          "delta_pp": null,
+          "holding_return": -0.04962490434905719,
+          "holding_return_coverage": 1.0,
+          "status": "complete"
+        }
+      ]
+    },
+    "profit:bond:credit": {
+      "id": "profit:bond:credit",
+      "name": "信用债",
+      "denominator_id": "profit:bond:credit",
+      "status": "complete",
+      "target_version": null,
+      "holding_return": 0.008744383781418388,
+      "holding_return_coverage": 1.0,
+      "children": [
+        {
+          "id": "direct:fund-cn-000191",
+          "name": "富国信用债A",
+          "actual_weight": 0.44652796421938706,
+          "target_weight": null,
+          "delta_pp": null,
+          "holding_return": 0.006848810663524335,
+          "holding_return_coverage": 1.0,
+          "status": "complete"
+        },
+        {
+          "id": "direct:fund-cn-006662",
+          "name": "易方达安悦超短债A",
+          "actual_weight": 0.15649289293224675,
+          "target_weight": null,
+          "delta_pp": null,
+          "holding_return": -0.00019681165124970404,
+          "holding_return_coverage": 1.0,
+          "status": "complete"
+        },
+        {
+          "id": "advisory-tiaa001001:tiaa001001-fund-000191",
+          "name": "富国信用债债券A",
+          "actual_weight": 0.3969791428483661,
+          "target_weight": null,
+          "delta_pp": null,
+          "holding_return": 0.014469095496030407,
+          "holding_return_coverage": 1.0,
+          "status": "complete"
+        }
+      ]
+    },
+    "profit:bond:medium_rate": {
+      "id": "profit:bond:medium_rate",
+      "name": "中期利率债",
+      "denominator_id": "profit:bond:medium_rate",
+      "status": "complete",
+      "target_version": null,
+      "holding_return": 0.004124106957217039,
+      "holding_return_coverage": 1.0,
+      "children": [
+        {
+          "id": "direct:fund-cn-007171",
+          "name": "易方达中债3-5年国开行债券指数A",
+          "actual_weight": 1.0,
+          "target_weight": null,
+          "delta_pp": null,
+          "holding_return": 0.004124106957217039,
+          "holding_return_coverage": 1.0,
+          "status": "complete"
+        }
+      ]
+    },
+    "profit:bond:short_rate": {
+      "id": "profit:bond:short_rate",
+      "name": "短期利率债",
+      "denominator_id": "profit:bond:short_rate",
+      "status": "complete",
+      "target_version": null,
+      "holding_return": 0.006045817742557409,
+      "holding_return_coverage": 1.0,
+      "children": [
+        {
+          "id": "direct:fund-cn-007169",
+          "name": "易方达中债1—3年国开行债券指数A",
+          "actual_weight": 0.7624968164813449,
+          "target_weight": null,
+          "delta_pp": null,
+          "holding_return": 0.004617664025112863,
+          "holding_return_coverage": 1.0,
+          "status": "complete"
+        },
+        {
+          "id": "advisory-tiaa001001:tiaa001001-fund-007169",
+          "name": "易方达中债1—3年国开行债券指数A",
+          "actual_weight": 0.23750318351865507,
+          "target_weight": null,
+          "delta_pp": null,
+          "holding_return": 0.01065843211475238,
+          "holding_return_coverage": 1.0,
+          "status": "complete"
+        }
+      ]
+    },
+    "profit:cash:cash": {
+      "id": "profit:cash:cash",
+      "name": "货币基金",
+      "denominator_id": "profit:cash:cash",
+      "status": "complete",
+      "target_version": null,
+      "holding_return": 0.0,
+      "holding_return_coverage": 1.0,
+      "children": [
+        {
+          "id": "advisory-tiaa001001:tiaa001001-fund-000905",
+          "name": "鹏华安盈宝货币A",
+          "actual_weight": 0.9006086995248672,
+          "target_weight": null,
+          "delta_pp": null,
+          "holding_return": 0.0,
+          "holding_return_coverage": 1.0,
+          "status": "complete"
+        },
+        {
+          "id": "advisory-tiaa001001:tiaa001001-fund-000638",
+          "name": "富国富钱包货币A",
+          "actual_weight": 0.09939130047513285,
+          "target_weight": null,
+          "delta_pp": null,
+          "holding_return": 0.0,
+          "holding_return_coverage": 1.0,
+          "status": "complete"
+        }
+      ]
+    },
+    "profit:equity:cn_broad": {
+      "id": "profit:equity:cn_broad",
+      "name": "A股宽基",
+      "denominator_id": "profit:equity:cn_broad",
+      "status": "complete",
+      "target_version": null,
+      "holding_return": -0.08238065568735045,
+      "holding_return_coverage": 1.0,
+      "children": [
+        {
+          "id": "direct:fund-cn-002656",
+          "name": "南方创业板ETF联接A",
+          "actual_weight": 0.2831089134595144,
+          "target_weight": null,
+          "delta_pp": null,
+          "holding_return": -0.07172474089730255,
+          "holding_return_coverage": 1.0,
+          "status": "complete"
+        },
+        {
+          "id": "direct:fund-cn-022444",
+          "name": "景顺长城中证A500ETF联接A",
+          "actual_weight": 0.4656624100983641,
+          "target_weight": null,
+          "delta_pp": null,
+          "holding_return": -0.08314368923448989,
+          "holding_return_coverage": 1.0,
+          "status": "complete"
+        },
+        {
+          "id": "direct:fund-cn-019923",
+          "name": "华泰柏瑞中证2000指数增强A",
+          "actual_weight": 0.1071076007354539,
+          "target_weight": null,
+          "delta_pp": null,
+          "holding_return": -0.03366247190277599,
+          "holding_return_coverage": 1.0,
+          "status": "complete"
+        },
+        {
+          "id": "advisory-tiaa001001:tiaa001001-fund-110020",
+          "name": "易方达沪深300ETF联接A",
+          "actual_weight": 0.13616781328190655,
+          "target_weight": null,
+          "delta_pp": null,
+          "holding_return": -0.1322751322751322,
+          "holding_return_coverage": 1.0,
+          "status": "complete"
+        },
+        {
+          "id": "advisory-tiaa001001:tiaa001001-fund-005313",
+          "name": "万家中证1000指数增强A",
+          "actual_weight": 0.00795326242476099,
+          "target_weight": null,
+          "delta_pp": null,
+          "holding_return": -0.1297082406845899,
+          "holding_return_coverage": 1.0,
+          "status": "complete"
+        }
+      ]
+    },
+    "profit:equity:cn_dividend": {
+      "id": "profit:equity:cn_dividend",
+      "name": "A股红利",
+      "denominator_id": "profit:equity:cn_dividend",
+      "status": "complete",
+      "target_version": null,
+      "holding_return": 0.016261170149882244,
+      "holding_return_coverage": 1.0,
+      "children": [
+        {
+          "id": "direct:fund-cn-007466",
+          "name": "华泰柏瑞中证红利低波ETF联接A",
+          "actual_weight": 0.6928420680799042,
+          "target_weight": null,
+          "delta_pp": null,
+          "holding_return": 0.02448634982725211,
+          "holding_return_coverage": 1.0,
+          "status": "complete"
+        },
+        {
+          "id": "advisory-tiaa001001:tiaa001001-fund-009051",
+          "name": "易方达中证红利ETF联接A",
+          "actual_weight": 0.19450633869567427,
+          "target_weight": null,
+          "delta_pp": null,
+          "holding_return": -0.016889238020424066,
+          "holding_return_coverage": 1.0,
+          "status": "complete"
+        },
+        {
+          "id": "advisory-tiaa001001:tiaa001001-fund-090010",
+          "name": "大成中证红利指数A",
+          "actual_weight": 0.11265159322442149,
+          "target_weight": null,
+          "delta_pp": null,
+          "holding_return": 0.024895343237135645,
+          "holding_return_coverage": 1.0,
+          "status": "complete"
+        }
+      ]
+    },
+    "profit:equity:cn_theme": {
+      "id": "profit:equity:cn_theme",
+      "name": "A股主题",
+      "denominator_id": "profit:equity:cn_theme",
+      "status": "complete",
+      "target_version": null,
+      "holding_return": 0.0013589946578874382,
+      "holding_return_coverage": 1.0,
+      "children": [
+        {
+          "id": "direct:fund-cn-000968",
+          "name": "广发中证养老产业指数A",
+          "actual_weight": 0.4236919852294724,
+          "target_weight": null,
+          "delta_pp": null,
+          "holding_return": 0.017526724730323528,
+          "holding_return_coverage": 1.0,
+          "status": "complete"
+        },
+        {
+          "id": "advisory-tiaa001001:tiaa001001-fund-000248",
+          "name": "汇添富中证主要消费ETF联接A",
+          "actual_weight": 0.3428314460950994,
+          "target_weight": null,
+          "delta_pp": null,
+          "holding_return": 0.030402837598175934,
+          "holding_return_coverage": 1.0,
+          "status": "complete"
+        },
+        {
+          "id": "advisory-tiaa001001:tiaa001001-fund-001717",
+          "name": "工银前沿医疗股票A",
+          "actual_weight": 0.1525678872122846,
+          "target_weight": null,
+          "delta_pp": null,
+          "holding_return": -0.08289461387495718,
+          "holding_return_coverage": 1.0,
+          "status": "complete"
+        },
+        {
+          "id": "advisory-tiaa001001:tiaa001001-fund-000968",
+          "name": "广发中证养老产业指数A",
+          "actual_weight": 0.08090868146314369,
+          "target_weight": null,
+          "delta_pp": null,
+          "holding_return": -0.027246115739698255,
+          "holding_return_coverage": 1.0,
+          "status": "complete"
+        }
+      ]
+    },
+    "profit:equity:hk_broad": {
+      "id": "profit:equity:hk_broad",
+      "name": "境外宽基",
+      "denominator_id": "profit:equity:hk_broad",
+      "status": "complete",
+      "target_version": null,
+      "holding_return": -0.03447231268616082,
+      "holding_return_coverage": 1.0,
+      "children": [
+        {
+          "id": "direct:fund-cn-501302",
+          "name": "南方恒生指数ETF联接A",
+          "actual_weight": 0.7360872490343103,
+          "target_weight": null,
+          "delta_pp": null,
+          "holding_return": -0.052383190146278284,
+          "holding_return_coverage": 1.0,
+          "status": "complete"
+        },
+        {
+          "id": "direct:fund-cn-005554",
+          "name": "南方恒生中国企业ETF联接A",
+          "actual_weight": 0.2639127509656898,
+          "target_weight": null,
+          "delta_pp": null,
+          "holding_return": 0.019260323272073616,
+          "holding_return_coverage": 1.0,
+          "status": "complete"
+        }
+      ]
+    },
+    "profit:equity:overseas_stock": {
+      "id": "profit:equity:overseas_stock",
+      "name": "境外个股",
+      "denominator_id": "profit:equity:overseas_stock",
+      "status": "complete",
+      "target_version": null,
+      "holding_return": -0.15141941574615,
+      "holding_return_coverage": 1.0,
+      "children": [
+        {
+          "id": "direct:stock-hk-03933",
+          "name": "联邦制药",
+          "actual_weight": 0.07020482268931831,
+          "target_weight": null,
+          "delta_pp": null,
+          "holding_return": -0.08200000000000005,
+          "holding_return_coverage": 1.0,
+          "status": "complete"
+        },
+        {
+          "id": "direct:stock-us-lkncy",
+          "name": "瑞幸咖啡",
+          "actual_weight": 0.14418434737625482,
+          "target_weight": null,
+          "delta_pp": null,
+          "holding_return": 0.07761194029850747,
+          "holding_return_coverage": 1.0,
+          "status": "complete"
+        },
+        {
+          "id": "direct:stock-hk-01810",
+          "name": "小米集团-W",
+          "actual_weight": 0.10237566010178008,
+          "target_weight": null,
+          "delta_pp": null,
+          "holding_return": -0.017612524461839526,
+          "holding_return_coverage": 1.0,
+          "status": "complete"
+        },
+        {
+          "id": "direct:stock-hk-02020",
+          "name": "安踏体育",
+          "actual_weight": 0.08397047419702777,
+          "target_weight": null,
+          "delta_pp": null,
+          "holding_return": 0.1311813186813187,
+          "holding_return_coverage": 1.0,
+          "status": "complete"
+        },
+        {
+          "id": "direct:stock-hk-02097",
+          "name": "蜜雪集团",
+          "actual_weight": 0.20699461156037205,
+          "target_weight": null,
+          "delta_pp": null,
+          "holding_return": 0.08847184986595166,
+          "holding_return_coverage": 1.0,
+          "status": "complete"
+        },
+        {
+          "id": "direct:stock-hk-02150",
+          "name": "奈雪的茶",
+          "actual_weight": 0.028296061432513914,
+          "target_weight": null,
+          "delta_pp": null,
+          "holding_return": -0.30188679245283023,
+          "holding_return_coverage": 1.0,
+          "status": "complete"
+        },
+        {
+          "id": "direct:stock-hk-09618",
+          "name": "京东集团-SW",
+          "actual_weight": 0.10777995291591785,
+          "target_weight": null,
+          "delta_pp": null,
+          "holding_return": 0.026253446735795494,
+          "holding_return_coverage": 1.0,
+          "status": "complete"
+        },
+        {
+          "id": "direct:stock-hk-09988",
+          "name": "阿里巴巴-W",
+          "actual_weight": 0.2561940697268152,
+          "target_weight": null,
+          "delta_pp": null,
+          "holding_return": -0.43568872927208907,
+          "holding_return_coverage": 1.0,
+          "status": "complete"
+        }
+      ]
+    },
+    "profit:equity:overseas_theme": {
+      "id": "profit:equity:overseas_theme",
+      "name": "境外主题",
+      "denominator_id": "profit:equity:overseas_theme",
+      "status": "estimated",
+      "target_version": null,
+      "holding_return": -0.1459006217256184,
+      "holding_return_coverage": 1.0,
+      "children": [
+        {
+          "id": "direct:fund-cn-013308",
+          "name": "易方达恒生科技ETF联接（QDII）A",
+          "actual_weight": 0.6082680706498844,
+          "target_weight": null,
+          "delta_pp": null,
+          "holding_return": -0.04781458429942041,
+          "holding_return_coverage": 1.0,
+          "status": "complete"
+        },
+        {
+          "id": "advisory-tiaa001001:tiaa001001-fund-164906",
+          "name": "交银中证海外中国互联网指数（LOF）A",
+          "actual_weight": 0.26723680193458976,
+          "target_weight": null,
+          "delta_pp": null,
+          "holding_return": -0.21513630548174392,
+          "holding_return_coverage": 1.0,
+          "status": "estimated"
+        },
+        {
+          "id": "advisory-tiaa001001:tiaa001001-fund-012348",
+          "name": "天弘恒生科技ETF联接A",
+          "actual_weight": 0.12449512741552585,
+          "target_weight": null,
+          "delta_pp": null,
+          "holding_return": -0.3499734466277218,
+          "holding_return_coverage": 1.0,
+          "status": "complete"
+        }
+      ]
+    },
+    "profit:gold:gold": {
+      "id": "profit:gold:gold",
+      "name": "黄金",
+      "denominator_id": "profit:gold:gold",
+      "status": "complete",
+      "target_version": null,
+      "holding_return": -0.04962490434905719,
+      "holding_return_coverage": 1.0,
+      "children": [
+        {
+          "id": "direct:fund-cn-000216",
+          "name": "华安黄金ETF联接A",
+          "actual_weight": 1.0,
+          "target_weight": null,
+          "delta_pp": null,
+          "holding_return": -0.04962490434905719,
+          "holding_return_coverage": 1.0,
+          "status": "complete"
+        }
+      ]
+    }
+  },
+  "positions": [
+    {
+      "id": "direct:fund-cn-002656",
+      "asset_id": "fund-cn-002656",
+      "name": "南方创业板ETF联接A",
+      "symbol": "002656",
+      "asset_type": "mutual_fund",
+      "market": "CN_FUND",
+      "asset_class": "equity",
+      "method": "direct_equity_funds",
+      "subgroup": "cn_broad",
+      "market_date": "2026-12-15",
+      "date_difference": false,
+      "daily_return": 0.002679006332196865,
+      "holding_return": -0.07172474089730255,
+      "class_weight": 0.1140509117192043,
+      "global_weight": 0.06328626212262209,
+      "status": "confirmed",
+      "holding_return_status": "calculated"
+    },
+    {
+      "id": "direct:fund-cn-022444",
+      "asset_id": "fund-cn-022444",
+      "name": "景顺长城中证A500ETF联接A",
+      "symbol": "022444",
+      "asset_type": "mutual_fund",
+      "market": "CN_FUND",
+      "asset_class": "equity",
+      "method": "direct_equity_funds",
+      "subgroup": "cn_broad",
+      "market_date": "2026-12-15",
+      "date_difference": false,
+      "daily_return": -0.00048267207259378164,
+      "holding_return": -0.08314368923448989,
+      "class_weight": 0.18759290117750124,
+      "global_weight": 0.10409433241087739,
+      "status": "confirmed",
+      "holding_return_status": "calculated"
+    },
+    {
+      "id": "direct:fund-cn-007466",
+      "asset_id": "fund-cn-007466",
+      "name": "华泰柏瑞中证红利低波ETF联接A",
+      "symbol": "007466",
+      "asset_type": "mutual_fund",
+      "market": "CN_FUND",
+      "asset_class": "equity",
+      "method": "direct_equity_funds",
+      "subgroup": "cn_dividend",
+      "market_date": "2026-12-15",
+      "date_difference": false,
+      "daily_return": -0.0014174344436569397,
+      "holding_return": 0.02448634982725211,
+      "class_weight": 0.11720275325904027,
+      "global_weight": 0.06503520272162512,
+      "status": "confirmed",
+      "holding_return_status": "calculated"
+    },
+    {
+      "id": "direct:fund-cn-019923",
+      "asset_id": "fund-cn-019923",
+      "name": "华泰柏瑞中证2000指数增强A",
+      "symbol": "019923",
+      "asset_type": "mutual_fund",
+      "market": "CN_FUND",
+      "asset_class": "equity",
+      "method": "direct_equity_funds",
+      "subgroup": "cn_broad",
+      "market_date": "2026-12-15",
+      "date_difference": false,
+      "daily_return": -0.0007293059438433502,
+      "holding_return": -0.03366247190277599,
+      "class_weight": 0.04314848079723893,
+      "global_weight": 0.023942869239397604,
+      "status": "confirmed",
+      "holding_return_status": "calculated"
+    },
+    {
+      "id": "direct:fund-cn-007169",
+      "asset_id": "fund-cn-007169",
+      "name": "易方达中债1—3年国开行债券指数A",
+      "symbol": "007169",
+      "asset_type": "mutual_fund",
+      "market": "CN_FUND",
+      "asset_class": "bond",
+      "method": "direct_bond_funds",
+      "subgroup": "short_rate",
+      "market_date": "2026-12-15",
+      "date_difference": false,
+      "daily_return": 0.0005917159763313418,
+      "holding_return": 0.004617664025112863,
+      "class_weight": 0.28492846716325126,
+      "global_weight": 0.06427272048775272,
+      "status": "confirmed",
+      "holding_return_status": "calculated"
+    },
+    {
+      "id": "direct:fund-cn-000191",
+      "asset_id": "fund-cn-000191",
+      "name": "富国信用债A",
+      "symbol": "000191",
+      "asset_type": "mutual_fund",
+      "market": "CN_FUND",
+      "asset_class": "bond",
+      "method": "direct_bond_funds",
+      "subgroup": "credit",
+      "market_date": "2026-12-15",
+      "date_difference": false,
+      "daily_return": 0.00021947472382755073,
+      "holding_return": 0.006848810663524335,
+      "class_weight": 0.1565758605685195,
+      "global_weight": 0.035319589585563686,
+      "status": "confirmed",
+      "holding_return_status": "calculated"
+    },
+    {
+      "id": "direct:fund-cn-006662",
+      "asset_id": "fund-cn-006662",
+      "name": "易方达安悦超短债A",
+      "symbol": "006662",
+      "asset_type": "mutual_fund",
+      "market": "CN_FUND",
+      "asset_class": "bond",
+      "method": "direct_bond_funds",
+      "subgroup": "credit",
+      "market_date": "2026-12-15",
+      "date_difference": false,
+      "daily_return": 9.843488532323974e-05,
+      "holding_return": -0.00019681165124970404,
+      "class_weight": 0.05487452376372324,
+      "global_weight": 0.012378317136502727,
+      "status": "confirmed",
+      "holding_return_status": "calculated"
+    },
+    {
+      "id": "direct:stock-hk-03933",
+      "asset_id": "stock-hk-03933",
+      "name": "联邦制药",
+      "symbol": "03933",
+      "asset_type": "stock",
+      "market": "HKEX",
+      "asset_class": "equity",
+      "method": "active_stocks",
+      "subgroup": "overseas_stock",
+      "market_date": "2026-12-15",
+      "date_difference": false,
+      "daily_return": -0.025477707006369532,
+      "holding_return": -0.08200000000000005,
+      "class_weight": 0.008767496711833571,
+      "global_weight": 0.004865038662999981,
+      "status": "confirmed",
+      "holding_return_status": "calculated"
+    },
+    {
+      "id": "direct:stock-us-lkncy",
+      "asset_id": "stock-us-lkncy",
+      "name": "瑞幸咖啡",
+      "symbol": "LKNCY",
+      "asset_type": "stock",
+      "market": "US_OTC",
+      "asset_class": "equity",
+      "method": "active_stocks",
+      "subgroup": "overseas_stock",
+      "market_date": "2026-12-15",
+      "date_difference": false,
+      "daily_return": -0.025377969762418906,
+      "holding_return": 0.07761194029850747,
+      "class_weight": 0.018006395331463775,
+      "global_weight": 0.009991655811013498,
+      "status": "confirmed",
+      "holding_return_status": "calculated"
+    },
+    {
+      "id": "direct:stock-hk-01810",
+      "asset_id": "stock-hk-01810",
+      "name": "小米集团-W",
+      "symbol": "01810",
+      "asset_type": "stock",
+      "market": "HKEX",
+      "asset_class": "equity",
+      "method": "active_stocks",
+      "subgroup": "overseas_stock",
+      "market_date": "2026-12-15",
+      "date_difference": false,
+      "daily_return": -0.003968253968253843,
+      "holding_return": -0.017612524461839526,
+      "class_weight": 0.012785136817256217,
+      "global_weight": 0.007094406416342747,
+      "status": "confirmed",
+      "holding_return_status": "calculated"
+    },
+    {
+      "id": "direct:stock-hk-02020",
+      "asset_id": "stock-hk-02020",
+      "name": "安踏体育",
+      "symbol": "02020",
+      "asset_type": "stock",
+      "market": "HKEX",
+      "asset_class": "equity",
+      "method": "active_stocks",
+      "subgroup": "overseas_stock",
+      "market_date": "2026-12-15",
+      "date_difference": false,
+      "daily_return": -0.005434782608695676,
+      "holding_return": 0.1311813186813187,
+      "class_weight": 0.010486613714153877,
+      "global_weight": 0.00581896781260782,
+      "status": "confirmed",
+      "holding_return_status": "calculated"
+    },
+    {
+      "id": "direct:stock-hk-02097",
+      "asset_id": "stock-hk-02097",
+      "name": "蜜雪集团",
+      "symbol": "02097",
+      "asset_type": "stock",
+      "market": "HKEX",
+      "asset_class": "equity",
+      "method": "active_stocks",
+      "subgroup": "overseas_stock",
+      "market_date": "2026-12-15",
+      "date_difference": false,
+      "daily_return": -0.0087890625,
+      "holding_return": 0.08847184986595166,
+      "class_weight": 0.025850426034890555,
+      "global_weight": 0.014344267953362324,
+      "status": "confirmed",
+      "holding_return_status": "calculated"
+    },
+    {
+      "id": "direct:stock-hk-02150",
+      "asset_id": "stock-hk-02150",
+      "name": "奈雪的茶",
+      "symbol": "02150",
+      "asset_type": "stock",
+      "market": "HKEX",
+      "asset_class": "equity",
+      "method": "active_stocks",
+      "subgroup": "overseas_stock",
+      "market_date": "2026-12-15",
+      "date_difference": false,
+      "daily_return": -0.006711409395973145,
+      "holding_return": -0.30188679245283023,
+      "class_weight": 0.003533740504769522,
+      "global_weight": 0.001960854363082781,
+      "status": "confirmed",
+      "holding_return_status": "calculated"
+    },
+    {
+      "id": "direct:stock-hk-09618",
+      "asset_id": "stock-hk-09618",
+      "name": "京东集团-SW",
+      "symbol": "09618",
+      "asset_type": "stock",
+      "market": "HKEX",
+      "asset_class": "equity",
+      "method": "active_stocks",
+      "subgroup": "overseas_stock",
+      "market_date": "2026-12-15",
+      "date_difference": false,
+      "daily_return": -0.016744186046511622,
+      "holding_return": 0.026253446735795494,
+      "class_weight": 0.01346004941816715,
+      "global_weight": 0.007468911934336934,
+      "status": "confirmed",
+      "holding_return_status": "calculated"
+    },
+    {
+      "id": "direct:stock-hk-09988",
+      "asset_id": "stock-hk-09988",
+      "name": "阿里巴巴-W",
+      "symbol": "09988",
+      "asset_type": "stock",
+      "market": "HKEX",
+      "asset_class": "equity",
+      "method": "active_stocks",
+      "subgroup": "overseas_stock",
+      "market_date": "2026-12-15",
+      "date_difference": false,
+      "daily_return": -0.017018779342723,
+      "holding_return": -0.43568872927208907,
+      "class_weight": 0.03199467754318351,
+      "global_weight": 0.017753681395479233,
+      "status": "confirmed",
+      "holding_return_status": "calculated"
+    },
+    {
+      "id": "direct:fund-cn-013308",
+      "asset_id": "fund-cn-013308",
+      "name": "易方达恒生科技ETF联接（QDII）A",
+      "symbol": "013308",
+      "asset_type": "mutual_fund",
+      "market": "CN_FUND",
+      "asset_class": "equity",
+      "method": "direct_equity_funds",
+      "subgroup": "overseas_theme",
+      "market_date": "2026-12-15",
+      "date_difference": false,
+      "daily_return": -0.009685230024213065,
+      "holding_return": -0.04781458429942041,
+      "class_weight": 0.04251580911821807,
+      "global_weight": 0.02359180299089052,
+      "status": "confirmed",
+      "holding_return_status": "calculated"
+    },
+    {
+      "id": "direct:fund-cn-007171",
+      "asset_id": "fund-cn-007171",
+      "name": "易方达中债3-5年国开行债券指数A",
+      "symbol": "007171",
+      "asset_type": "mutual_fund",
+      "market": "CN_FUND",
+      "asset_class": "bond",
+      "method": "direct_bond_funds",
+      "subgroup": "medium_rate",
+      "market_date": "2026-12-15",
+      "date_difference": false,
+      "daily_return": 0.0010785371114814257,
+      "holding_return": 0.004124106957217039,
+      "class_weight": 0.27566990301091293,
+      "global_weight": 0.06218422047999386,
+      "status": "confirmed",
+      "holding_return_status": "calculated"
+    },
+    {
+      "id": "direct:fund-cn-000216",
+      "asset_id": "fund-cn-000216",
+      "name": "华安黄金ETF联接A",
+      "symbol": "000216",
+      "asset_type": "mutual_fund",
+      "market": "CN_FUND",
+      "asset_class": "gold",
+      "method": "gold",
+      "subgroup": "unclassified",
+      "market_date": "2026-12-15",
+      "date_difference": false,
+      "daily_return": 0.0007261373125657666,
+      "holding_return": -0.04962490434905719,
+      "class_weight": 1.0,
+      "global_weight": 0.04709389926446051,
+      "status": "confirmed",
+      "holding_return_status": "calculated"
+    },
+    {
+      "id": "direct:fund-cn-501302",
+      "asset_id": "fund-cn-501302",
+      "name": "南方恒生指数ETF联接A",
+      "symbol": "501302",
+      "asset_type": "mutual_fund",
+      "market": "CN_FUND",
+      "asset_class": "equity",
+      "method": "direct_equity_funds",
+      "subgroup": "hk_broad",
+      "market_date": "2026-12-15",
+      "date_difference": false,
+      "daily_return": -0.009119746233148152,
+      "holding_return": -0.052383190146278284,
+      "class_weight": 0.10584298012380083,
+      "global_weight": 0.05873172325396182,
+      "status": "confirmed",
+      "holding_return_status": "calculated"
+    },
+    {
+      "id": "direct:fund-cn-000968",
+      "asset_id": "fund-cn-000968",
+      "name": "广发中证养老产业指数A",
+      "symbol": "000968",
+      "asset_type": "mutual_fund",
+      "market": "CN_FUND",
+      "asset_class": "equity",
+      "method": "direct_equity_funds",
+      "subgroup": "cn_theme",
+      "market_date": "2026-12-15",
+      "date_difference": false,
+      "daily_return": -0.008719596145020714,
+      "holding_return": 0.017526724730323528,
+      "class_weight": 0.03788382695407152,
+      "global_weight": 0.021021540000716384,
+      "status": "confirmed",
+      "holding_return_status": "calculated"
+    },
+    {
+      "id": "direct:fund-cn-005554",
+      "asset_id": "fund-cn-005554",
+      "name": "南方恒生中国企业ETF联接A",
+      "symbol": "005554",
+      "asset_type": "mutual_fund",
+      "market": "CN_FUND",
+      "asset_class": "equity",
+      "method": "direct_equity_funds",
+      "subgroup": "hk_broad",
+      "market_date": "2026-12-15",
+      "date_difference": false,
+      "daily_return": -0.006810302129767187,
+      "holding_return": 0.019260323272073616,
+      "class_weight": 0.03794837105455291,
+      "global_weight": 0.02105735518886315,
+      "status": "confirmed",
+      "holding_return_status": "calculated"
+    },
+    {
+      "id": "advisory-tiaa001001:tiaa001001-fund-000905",
+      "asset_id": "tiaa001001-fund-000905",
+      "name": "鹏华安盈宝货币A",
+      "symbol": "000905",
+      "asset_type": "money_market_fund",
+      "market": "CN_FUND",
+      "asset_class": "cash",
+      "method": "cash",
+      "subgroup": "unclassified",
+      "market_date": "2026-12-15",
+      "date_difference": false,
+      "daily_return": 3.044e-05,
+      "holding_return": 0.0,
+      "class_weight": 0.9006086995248672,
+      "global_weight": 0.03605261785883881,
+      "status": "confirmed",
+      "holding_return_status": "calculated"
+    },
+    {
+      "id": "advisory-tiaa001001:tiaa001001-fund-110020",
+      "asset_id": "tiaa001001-fund-110020",
+      "name": "易方达沪深300ETF联接A",
+      "symbol": "110020",
+      "asset_type": "mutual_fund",
+      "market": "CN_FUND",
+      "asset_class": "equity",
+      "method": "advisory_equity_funds",
+      "subgroup": "cn_broad",
+      "market_date": "2026-12-15",
+      "date_difference": false,
+      "daily_return": -0.0015672091621458106,
+      "holding_return": -0.1322751322751322,
+      "class_weight": 0.0548554373009265,
+      "global_weight": 0.03043899896587092,
+      "status": "confirmed",
+      "holding_return_status": "calculated"
+    },
+    {
+      "id": "advisory-tiaa001001:tiaa001001-fund-000191",
+      "asset_id": "tiaa001001-fund-000191",
+      "name": "富国信用债债券A",
+      "symbol": "000191",
+      "asset_type": "mutual_fund",
+      "market": "CN_FUND",
+      "asset_class": "bond",
+      "method": "advisory_bond_funds",
+      "subgroup": "credit",
+      "market_date": "2026-12-15",
+      "date_difference": false,
+      "daily_return": 0.00021947472382755073,
+      "holding_return": 0.014469095496030407,
+      "class_weight": 0.13920147426354051,
+      "global_weight": 0.03140036352246086,
+      "status": "confirmed",
+      "holding_return_status": "calculated"
+    },
+    {
+      "id": "advisory-tiaa001001:tiaa001001-fund-007169",
+      "asset_id": "tiaa001001-fund-007169",
+      "name": "易方达中债1—3年国开行债券指数A",
+      "symbol": "007169",
+      "asset_type": "mutual_fund",
+      "market": "CN_FUND",
+      "asset_class": "bond",
+      "method": "advisory_bond_funds",
+      "subgroup": "short_rate",
+      "market_date": "2026-12-15",
+      "date_difference": false,
+      "daily_return": 0.0005917159763313418,
+      "holding_return": 0.01065843211475238,
+      "class_weight": 0.0887497712300526,
+      "global_weight": 0.02001972388512841,
+      "status": "confirmed",
+      "holding_return_status": "calculated"
+    },
+    {
+      "id": "advisory-tiaa001001:tiaa001001-fund-009051",
+      "asset_id": "tiaa001001-fund-009051",
+      "name": "易方达中证红利ETF联接A",
+      "symbol": "009051",
+      "asset_type": "mutual_fund",
+      "market": "CN_FUND",
+      "asset_class": "equity",
+      "method": "advisory_equity_funds",
+      "subgroup": "cn_dividend",
+      "market_date": "2026-12-15",
+      "date_difference": false,
+      "daily_return": 0.002563486341424337,
+      "holding_return": -0.016889238020424066,
+      "class_weight": 0.03290313835106117,
+      "global_weight": 0.018257781607821454,
+      "status": "confirmed",
+      "holding_return_status": "calculated"
+    },
+    {
+      "id": "advisory-tiaa001001:tiaa001001-fund-000248",
+      "asset_id": "tiaa001001-fund-000248",
+      "name": "汇添富中证主要消费ETF联接A",
+      "symbol": "000248",
+      "asset_type": "mutual_fund",
+      "market": "CN_FUND",
+      "asset_class": "equity",
+      "method": "advisory_equity_funds",
+      "subgroup": "cn_theme",
+      "market_date": "2026-12-15",
+      "date_difference": false,
+      "daily_return": -0.008048780487804774,
+      "holding_return": 0.030402837598175934,
+      "class_weight": 0.030653794810979598,
+      "global_weight": 0.017009632489716164,
+      "status": "confirmed",
+      "holding_return_status": "calculated"
+    },
+    {
+      "id": "advisory-tiaa001001:tiaa001001-fund-164906",
+      "asset_id": "tiaa001001-fund-164906",
+      "name": "交银中证海外中国互联网指数（LOF）A",
+      "symbol": "164906",
+      "asset_type": "mutual_fund",
+      "market": "CN_FUND",
+      "asset_class": "equity",
+      "method": "advisory_equity_funds",
+      "subgroup": "overseas_theme",
+      "market_date": "2026-12-14",
+      "date_difference": true,
+      "daily_return": null,
+      "holding_return": -0.21513630548174392,
+      "class_weight": 0.018678917090412018,
+      "global_weight": 0.010364834663145361,
+      "status": "estimated",
+      "holding_return_status": "calculated",
+      "valuation_market_date": "2026-12-14",
+      "valuation_lag_trading_days": 1
+    },
+    {
+      "id": "advisory-tiaa001001:tiaa001001-fund-090010",
+      "asset_id": "tiaa001001-fund-090010",
+      "name": "大成中证红利指数A",
+      "symbol": "090010",
+      "asset_type": "mutual_fund",
+      "market": "CN_FUND",
+      "asset_class": "equity",
+      "method": "advisory_equity_funds",
+      "subgroup": "cn_dividend",
+      "market_date": "2026-12-15",
+      "date_difference": false,
+      "daily_return": 0.002609357445729099,
+      "holding_return": 0.024895343237135645,
+      "class_weight": 0.019056401874542293,
+      "global_weight": 0.01057429902108567,
+      "status": "confirmed",
+      "holding_return_status": "calculated"
+    },
+    {
+      "id": "advisory-tiaa001001:tiaa001001-fund-001717",
+      "asset_id": "tiaa001001-fund-001717",
+      "name": "工银前沿医疗股票A",
+      "symbol": "001717",
+      "asset_type": "mutual_fund",
+      "market": "CN_FUND",
+      "asset_class": "equity",
+      "method": "advisory_equity_funds",
+      "subgroup": "cn_theme",
+      "market_date": "2026-12-15",
+      "date_difference": false,
+      "daily_return": -0.01108498488411147,
+      "holding_return": -0.08289461387495718,
+      "class_weight": 0.013641644495040683,
+      "global_weight": 0.007569678105005441,
+      "status": "confirmed",
+      "holding_return_status": "calculated"
+    },
+    {
+      "id": "advisory-tiaa001001:tiaa001001-fund-012348",
+      "asset_id": "tiaa001001-fund-012348",
+      "name": "天弘恒生科技ETF联接A",
+      "symbol": "012348",
+      "asset_type": "mutual_fund",
+      "market": "CN_FUND",
+      "asset_class": "equity",
+      "method": "advisory_equity_funds",
+      "subgroup": "overseas_theme",
+      "market_date": "2026-12-15",
+      "date_difference": false,
+      "daily_return": -0.009908998988877649,
+      "holding_return": -0.3499734466277218,
+      "class_weight": 0.008701773656624107,
+      "global_weight": 0.0048285692789609815,
+      "status": "confirmed",
+      "holding_return_status": "calculated"
+    },
+    {
+      "id": "advisory-tiaa001001:tiaa001001-fund-000638",
+      "asset_id": "tiaa001001-fund-000638",
+      "name": "富国富钱包货币A",
+      "symbol": "000638",
+      "asset_type": "money_market_fund",
+      "market": "CN_FUND",
+      "asset_class": "cash",
+      "method": "cash",
+      "subgroup": "unclassified",
+      "market_date": "2026-12-15",
+      "date_difference": false,
+      "daily_return": 2.5640000000000002e-05,
+      "holding_return": 0.0,
+      "class_weight": 0.09939130047513285,
+      "global_weight": 0.003978771886628936,
+      "status": "confirmed",
+      "holding_return_status": "calculated"
+    },
+    {
+      "id": "advisory-tiaa001001:tiaa001001-fund-000968",
+      "asset_id": "tiaa001001-fund-000968",
+      "name": "广发中证养老产业指数A",
+      "symbol": "000968",
+      "asset_type": "mutual_fund",
+      "market": "CN_FUND",
+      "asset_class": "equity",
+      "method": "advisory_equity_funds",
+      "subgroup": "cn_theme",
+      "market_date": "2026-12-15",
+      "date_difference": false,
+      "daily_return": -0.008719596145020714,
+      "holding_return": -0.027246115739698255,
+      "class_weight": 0.00723433672216327,
+      "global_weight": 0.004014296099704423,
+      "status": "confirmed",
+      "holding_return_status": "calculated"
+    },
+    {
+      "id": "advisory-tiaa001001:tiaa001001-fund-005313",
+      "asset_id": "tiaa001001-fund-005313",
+      "name": "万家中证1000指数增强A",
+      "symbol": "005313",
+      "asset_type": "mutual_fund",
+      "market": "CN_FUND",
+      "asset_class": "equity",
+      "method": "advisory_equity_funds",
+      "subgroup": "cn_broad",
+      "market_date": "2026-12-15",
+      "date_difference": false,
+      "daily_return": 0.003652187427150677,
+      "holding_return": -0.1297082406845899,
+      "class_weight": 0.0032039854189041474,
+      "global_weight": 0.0017778749683040381,
+      "status": "confirmed",
+      "holding_return_status": "calculated"
+    }
+  ],
+  "volatility_facts": {
+    "fund-cn-000191": {
+      "window_start_date": "2026-12-09",
+      "window_end_date": "2026-12-15",
+      "positive_days": 5,
+      "negative_days": 0,
+      "largest_daily_return": 0.0003661662394729426,
+      "cumulative": 0.0015383488389131283
+    },
+    "fund-cn-000216": {
+      "window_start_date": "2026-12-09",
+      "window_end_date": "2026-12-15",
+      "positive_days": 3,
+      "negative_days": 2,
+      "largest_daily_return": -0.025705105319528743,
+      "cumulative": -0.017817054484552286
+    },
+    "fund-cn-000968": {
+      "window_start_date": "2026-12-09",
+      "window_end_date": "2026-12-15",
+      "positive_days": 3,
+      "negative_days": 2,
+      "largest_daily_return": 0.021581018242518235,
+      "cumulative": 0.016231474947071334
+    },
+    "fund-cn-002656": {
+      "window_start_date": "2026-12-09",
+      "window_end_date": "2026-12-15",
+      "positive_days": 3,
+      "negative_days": 2,
+      "largest_daily_return": 0.015052356020942348,
+      "cumulative": -0.0019393939393941295
+    },
+    "fund-cn-005554": {
+      "window_start_date": "2026-12-09",
+      "window_end_date": "2026-12-15",
+      "positive_days": 2,
+      "negative_days": 3,
+      "largest_daily_return": -0.006810302129767187,
+      "cumulative": -0.003478693005342204
+    },
+    "fund-cn-006662": {
+      "window_start_date": "2026-12-09",
+      "window_end_date": "2026-12-15",
+      "positive_days": 3,
+      "negative_days": 0,
+      "largest_daily_return": 9.845426799248713e-05,
+      "cumulative": 0.00029536280397768344
+    },
+    "fund-cn-007169": {
+      "window_start_date": "2026-12-09",
+      "window_end_date": "2026-12-15",
+      "positive_days": 5,
+      "negative_days": 0,
+      "largest_daily_return": 0.00059206631142672,
+      "cumulative": 0.0018761726078799779
+    },
+    "fund-cn-007171": {
+      "window_start_date": "2026-12-09",
+      "window_end_date": "2026-12-15",
+      "positive_days": 5,
+      "negative_days": 0,
+      "largest_daily_return": 0.0010785371114814257,
+      "cumulative": 0.002651477953451664
+    },
+    "fund-cn-007466": {
+      "window_start_date": "2026-12-09",
+      "window_end_date": "2026-12-15",
+      "positive_days": 2,
+      "negative_days": 3,
+      "largest_daily_return": 0.006000831798467221,
+      "cumulative": 0.0005325758920649015
+    },
+    "fund-cn-013308": {
+      "window_start_date": "2026-12-09",
+      "window_end_date": "2026-12-15",
+      "positive_days": 3,
+      "negative_days": 2,
+      "largest_daily_return": 0.01915393654524089,
+      "cumulative": 0.013451327433627869
+    },
+    "fund-cn-019923": {
+      "window_start_date": "2026-12-09",
+      "window_end_date": "2026-12-15",
+      "positive_days": 3,
+      "negative_days": 2,
+      "largest_daily_return": 0.014584891548242274,
+      "cumulative": 0.012812615498336788
+    },
+    "fund-cn-022444": {
+      "window_start_date": "2026-12-09",
+      "window_end_date": "2026-12-15",
+      "positive_days": 2,
+      "negative_days": 3,
+      "largest_daily_return": -0.007875528236650053,
+      "cumulative": -0.0038483740619588147
+    },
+    "fund-cn-501302": {
+      "window_start_date": "2026-12-09",
+      "window_end_date": "2026-12-15",
+      "positive_days": 1,
+      "negative_days": 4,
+      "largest_daily_return": -0.009119746233148152,
+      "cumulative": -0.0184603299293008
+    },
+    "stock-hk-01810": {
+      "window_start_date": "2026-12-09",
+      "window_end_date": "2026-12-15",
+      "positive_days": 1,
+      "negative_days": 4,
+      "largest_daily_return": 0.04564315352697079,
+      "cumulative": 0.00560897435897445
+    },
+    "stock-hk-02020": {
+      "window_start_date": "2026-12-09",
+      "window_end_date": "2026-12-15",
+      "positive_days": 3,
+      "negative_days": 2,
+      "largest_daily_return": 0.018656716417910557,
+      "cumulative": 0.01981424148606825
+    },
+    "stock-hk-02097": {
+      "window_start_date": "2026-12-09",
+      "window_end_date": "2026-12-15",
+      "positive_days": 3,
+      "negative_days": 2,
+      "largest_daily_return": 0.097534833869239,
+      "cumulative": 0.14237478897017453
+    },
+    "stock-hk-02150": {
+      "window_start_date": "2026-12-09",
+      "window_end_date": "2026-12-15",
+      "positive_days": 2,
+      "negative_days": 2,
+      "largest_daily_return": 0.013513513513513598,
+      "cumulative": 0.006802721088435382
+    },
+    "stock-hk-03933": {
+      "window_start_date": "2026-12-09",
+      "window_end_date": "2026-12-15",
+      "positive_days": 3,
+      "negative_days": 2,
+      "largest_daily_return": 0.031134173461823567,
+      "cumulative": 0.005109489051094984
+    },
+    "stock-hk-09618": {
+      "window_start_date": "2026-12-09",
+      "window_end_date": "2026-12-15",
+      "positive_days": 4,
+      "negative_days": 1,
+      "largest_daily_return": -0.016744186046511622,
+      "cumulative": 0.03323558162267837
+    },
+    "stock-hk-09988": {
+      "window_start_date": "2026-12-09",
+      "window_end_date": "2026-12-15",
+      "positive_days": 1,
+      "negative_days": 3,
+      "largest_daily_return": -0.017018779342723,
+      "cumulative": -0.02389277389277389
+    },
+    "stock-us-lkncy": {
+      "window_start_date": "2026-12-09",
+      "window_end_date": "2026-12-15",
+      "positive_days": 3,
+      "negative_days": 2,
+      "largest_daily_return": 0.030542677938369067,
+      "cumulative": 0.031133961725221315
+    },
+    "tiaa001001-fund-000191": {
+      "window_start_date": "2026-12-09",
+      "window_end_date": "2026-12-15",
+      "positive_days": 5,
+      "negative_days": 0,
+      "largest_daily_return": 0.0003661662394729426,
+      "cumulative": 0.0015383488389131283
+    },
+    "tiaa001001-fund-000248": {
+      "window_start_date": "2026-12-09",
+      "window_end_date": "2026-12-15",
+      "positive_days": 3,
+      "negative_days": 2,
+      "largest_daily_return": 0.01803776969455373,
+      "cumulative": 0.011540566084663917
+    },
+    "tiaa001001-fund-000638": {
+      "window_start_date": null,
+      "window_end_date": "2026-12-15",
+      "positive_days": null,
+      "negative_days": null,
+      "largest_daily_return": null,
+      "cumulative": null
+    },
+    "tiaa001001-fund-000905": {
+      "window_start_date": null,
+      "window_end_date": "2026-12-15",
+      "positive_days": null,
+      "negative_days": null,
+      "largest_daily_return": null,
+      "cumulative": null
+    },
+    "tiaa001001-fund-000968": {
+      "window_start_date": "2026-12-09",
+      "window_end_date": "2026-12-15",
+      "positive_days": 3,
+      "negative_days": 2,
+      "largest_daily_return": 0.021581018242518235,
+      "cumulative": 0.016231474947071334
+    },
+    "tiaa001001-fund-001717": {
+      "window_start_date": "2026-12-09",
+      "window_end_date": "2026-12-15",
+      "positive_days": 1,
+      "negative_days": 4,
+      "largest_daily_return": -0.01108498488411147,
+      "cumulative": -0.019647019647019648
+    },
+    "tiaa001001-fund-005313": {
+      "window_start_date": "2026-12-09",
+      "window_end_date": "2026-12-15",
+      "positive_days": 3,
+      "negative_days": 2,
+      "largest_daily_return": 0.010603204524033849,
+      "cumulative": 0.005136186770428042
+    },
+    "tiaa001001-fund-007169": {
+      "window_start_date": "2026-12-09",
+      "window_end_date": "2026-12-15",
+      "positive_days": 5,
+      "negative_days": 0,
+      "largest_daily_return": 0.00059206631142672,
+      "cumulative": 0.0018761726078799779
+    },
+    "tiaa001001-fund-009051": {
+      "window_start_date": "2026-12-09",
+      "window_end_date": "2026-12-15",
+      "positive_days": 3,
+      "negative_days": 1,
+      "largest_daily_return": 0.012983851334902319,
+      "cumulative": 0.013442383998704344
+    },
+    "tiaa001001-fund-012348": {
+      "window_start_date": "2026-12-09",
+      "window_end_date": "2026-12-15",
+      "positive_days": 3,
+      "negative_days": 2,
+      "largest_daily_return": 0.019167353668590126,
+      "cumulative": 0.012616339193381343
+    },
+    "tiaa001001-fund-090010": {
+      "window_start_date": "2026-12-09",
+      "window_end_date": "2026-12-15",
+      "positive_days": 4,
+      "negative_days": 1,
+      "largest_daily_return": 0.013479761992213346,
+      "cumulative": 0.0155647736867226
+    },
+    "tiaa001001-fund-110020": {
+      "window_start_date": "2026-12-09",
+      "window_end_date": "2026-12-15",
+      "positive_days": 2,
+      "negative_days": 3,
+      "largest_daily_return": -0.006957773512476062,
+      "cumulative": -0.005583238278201286
+    },
+    "tiaa001001-fund-164906": {
+      "window_start_date": null,
+      "window_end_date": "2026-12-14",
+      "positive_days": null,
+      "negative_days": null,
+      "largest_daily_return": null,
+      "cumulative": null
+    }
+  }
+}
