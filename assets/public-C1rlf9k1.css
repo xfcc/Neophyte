@@ -537,3 +537,21 @@ body[data-view="take-profit"] :is(.v2-date,#v2-coverage,#v2-status){display:none
 .pe-low { color: #086747; --pe-fill: #b6e5d4; }
 .pe-mid { color: #1856ac; --pe-fill: #bfd6fc; }
 .pe-high { color: #ae3035; --pe-fill: #f7d7d4; }
+
+/* Industry contributions share a single denominator across each row. */
+.industry-scroll{max-height:440px;overflow:auto;border:1px solid var(--line);border-radius:8px}
+.industry-scroll table{border-collapse:separate;border-spacing:1px;white-space:nowrap;font-variant-numeric:tabular-nums}
+.industry-scroll :is(td,th){padding:9px 12px;text-align:right;font-size:12px;border:0}
+.industry-scroll th:first-child{position:sticky;left:0;text-align:left;z-index:1;color:var(--ink)}
+.industry-scroll thead th{position:sticky;top:0;z-index:2;line-height:1.65}
+.industry-scroll thead th:first-child{z-index:3}
+.industry-scroll tbody th{background:var(--surface)}
+.industry-scroll td:nth-child(2){font-weight:700}
+.industry-scroll tr:hover>*{box-shadow:inset 0 -2px var(--accent)}
+.industry-method{margin-top:14px;color:var(--muted);font-size:12px;line-height:1.8}
+.industry-method summary{cursor:pointer}
+[aria-label="直持基金行业分布"] .allocation-range-tabs{flex-wrap:wrap}
+@media(max-width:600px){
+  [aria-label="直持基金行业分布"] .allocation-range-tabs button{padding:4px 7px;font-size:12px}
+  .industry-scroll :is(td,th){padding:8px}
+}
