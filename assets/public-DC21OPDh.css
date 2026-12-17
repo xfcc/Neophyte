@@ -550,8 +550,6 @@ body[data-view="take-profit"] :is(.v2-date,#v2-coverage,#v2-status){display:none
 .industry-scroll tr:hover>*{box-shadow:inset 0 -2px var(--accent)}
 .industry-method{margin-top:14px;color:var(--muted);font-size:12px;line-height:1.8}
 .industry-method summary{cursor:pointer}
-[aria-label="直持基金行业分布"] .allocation-range-tabs{flex-wrap:wrap}
 @media(max-width:600px){
-  [aria-label="直持基金行业分布"] .allocation-range-tabs button{padding:4px 7px;font-size:12px}
   .industry-scroll :is(td,th){padding:8px}
 }
