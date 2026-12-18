@@ -556,6 +556,7 @@ body[data-view="take-profit"] :is(.v2-date,#v2-coverage,#v2-status){display:none
 
 .tp-fund button.tp-state{border:0;background:transparent;font-family:inherit;cursor:help;padding:5px 8px;border-radius:4px}
 .tp-fund button.tp-state.hit{color:var(--primary-strong);background:var(--primary-soft)}
+.tp-fund button.tp-state.done{color:white;background:var(--primary-strong)}
 .tp-fund button.tp-state.fallen{color:var(--amber);background:var(--amber-soft);font-weight:600}
 .tp-fund button.tp-state:focus-visible{outline:2px solid var(--primary);outline-offset:2px}
 .tp-tip{position:fixed;z-index:100;pointer-events:none;white-space:pre-line;max-width:calc(100vw - 16px);background:var(--ink);color:white;padding:9px 13px;border-radius:7px;font-size:13px;line-height:1.8;font-variant-numeric:tabular-nums;box-shadow:0 4px 14px #18273621}
