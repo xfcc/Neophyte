@@ -4,8 +4,7 @@
   "generated_at": "2026-12-18T09:36:31+08:00",
   "valuation_input_date": "2026-12-16",
   "configuration_versions": {
-    "holdings": "9b0ae8b59500da27012ced100183dc122074d6d5caab86e8186d790eb74fd8f5",
-    "allocation": "a41a6cc534189730b50348cff85ca8c81e19387d669d5b0778d678c90373447c"
+    "allocation": "A0000014"
   },
   "status": "complete",
   "coverage": {
@@ -32,9 +31,9 @@
       "name": "个股",
       "denominator_id": "active_stocks",
       "status": "complete",
-      "target_version": null,
       "holding_return": -0.1622,
       "holding_return_coverage": 1.0,
+      "target_version": null,
       "children": [
         {
           "id": "direct:stock-hk-03933",
@@ -123,9 +122,9 @@
       "name": "投顾全部持仓",
       "denominator_id": "advisory",
       "status": "complete",
-      "target_version": null,
       "holding_return": -0.0518,
       "holding_return_coverage": 1.0,
+      "target_version": null,
       "children": [
         {
           "id": "advisory-tiaa001001:tiaa001001-fund-000905",
@@ -264,9 +263,9 @@
       "name": "投顾债券基金",
       "denominator_id": "advisory_bond_funds",
       "status": "complete",
-      "target_version": null,
       "holding_return": 0.0126,
       "holding_return_coverage": 1.0,
+      "target_version": null,
       "children": [
         {
           "id": "advisory-tiaa001001:tiaa001001-fund-000191",
@@ -295,9 +294,9 @@
       "name": "投顾股票基金",
       "denominator_id": "advisory_equity_funds",
       "status": "complete",
-      "target_version": null,
       "holding_return": -0.098,
       "holding_return_coverage": 1.0,
+      "target_version": null,
       "children": [
         {
           "id": "advisory-tiaa001001:tiaa001001-fund-110020",
@@ -396,9 +395,9 @@
       "name": "债券",
       "denominator_id": "bond",
       "status": "complete",
-      "target_version": null,
       "holding_return": 0.0062,
       "holding_return_coverage": 1.0,
+      "target_version": null,
       "children": [
         {
           "id": "direct_bond_funds",
@@ -427,9 +426,9 @@
       "name": "主动债券基金",
       "denominator_id": "direct_bond_funds",
       "status": "complete",
-      "target_version": "a41a6cc534189730b50348cff85ca8c81e19387d669d5b0778d678c90373447c",
       "holding_return": 0.0044,
       "holding_return_coverage": 1.0,
+      "target_version": "A0000014",
       "children": [
         {
           "id": "direct_bond_funds:credit",
@@ -478,9 +477,9 @@
       "name": "主动债券基金 · 信用债",
       "denominator_id": "direct_bond_funds:credit",
       "status": "complete",
-      "target_version": null,
       "holding_return": 0.0047,
       "holding_return_coverage": 1.0,
+      "target_version": null,
       "children": [
         {
           "id": "direct:fund-cn-000191",
@@ -509,9 +508,9 @@
       "name": "主动债券基金 · 中期利率债",
       "denominator_id": "direct_bond_funds:medium_rate",
       "status": "complete",
-      "target_version": null,
       "holding_return": 0.004,
       "holding_return_coverage": 1.0,
+      "target_version": null,
       "children": [
         {
           "id": "direct:fund-cn-007171",
@@ -530,9 +529,9 @@
       "name": "主动债券基金 · 短期利率债",
       "denominator_id": "direct_bond_funds:short_rate",
       "status": "complete",
-      "target_version": null,
       "holding_return": 0.0044,
       "holding_return_coverage": 1.0,
+      "target_version": null,
       "children": [
         {
           "id": "direct:fund-cn-007169",
@@ -551,9 +550,9 @@
       "name": "主动债券基金 · 待分类",
       "denominator_id": "direct_bond_funds:unclassified",
       "status": "complete",
-      "target_version": null,
       "holding_return": null,
       "holding_return_coverage": 0,
+      "target_version": null,
       "children": []
     },
     "direct_equity_funds": {
@@ -561,9 +560,9 @@
       "name": "主动股票基金",
       "denominator_id": "direct_equity_funds",
       "status": "complete",
-      "target_version": "a41a6cc534189730b50348cff85ca8c81e19387d669d5b0778d678c90373447c",
       "holding_return": -0.0453,
       "holding_return_coverage": 1.0,
+      "target_version": "A0000014",
       "children": [
         {
           "id": "direct_equity_funds:cn_broad",
@@ -632,9 +631,9 @@
       "name": "主动股票基金 · A股宽基",
       "denominator_id": "direct_equity_funds:cn_broad",
       "status": "complete",
-      "target_version": null,
       "holding_return": -0.0695,
       "holding_return_coverage": 1.0,
+      "target_version": null,
       "children": [
         {
           "id": "direct:fund-cn-002656",
@@ -673,9 +672,9 @@
       "name": "主动股票基金 · A股红利",
       "denominator_id": "direct_equity_funds:cn_dividend",
       "status": "complete",
-      "target_version": null,
       "holding_return": 0.017,
       "holding_return_coverage": 1.0,
+      "target_version": null,
       "children": [
         {
           "id": "direct:fund-cn-007466",
@@ -694,9 +693,9 @@
       "name": "主动股票基金 · A股主题",
       "denominator_id": "direct_equity_funds:cn_theme",
       "status": "complete",
-      "target_version": null,
       "holding_return": 0.0014,
       "holding_return_coverage": 1.0,
+      "target_version": null,
       "children": [
         {
           "id": "direct:fund-cn-000968",
@@ -715,9 +714,9 @@
       "name": "主动股票基金 · 境外宽基",
       "denominator_id": "direct_equity_funds:hk_broad",
       "status": "complete",
-      "target_version": null,
       "holding_return": -0.0411,
       "holding_return_coverage": 1.0,
+      "target_version": null,
       "children": [
         {
           "id": "direct:fund-cn-501302",
@@ -746,9 +745,9 @@
       "name": "主动股票基金 · 境外主题",
       "denominator_id": "direct_equity_funds:overseas_theme",
       "status": "complete",
-      "target_version": null,
       "holding_return": -0.0579,
       "holding_return_coverage": 1.0,
+      "target_version": null,
       "children": [
         {
           "id": "direct:fund-cn-013308",
@@ -767,9 +766,9 @@
       "name": "主动股票基金 · 待分类",
       "denominator_id": "direct_equity_funds:unclassified",
       "status": "complete",
-      "target_version": null,
       "holding_return": null,
       "holding_return_coverage": 0,
+      "target_version": null,
       "children": []
     },
     "equity": {
@@ -777,9 +776,9 @@
       "name": "股票",
       "denominator_id": "equity",
       "status": "complete",
-      "target_version": null,
       "holding_return": -0.0715,
       "holding_return_coverage": 1.0,
+      "target_version": null,
       "children": [
         {
           "id": "direct_equity_funds",
@@ -818,9 +817,9 @@
       "name": "全账户",
       "denominator_id": "global",
       "status": "complete",
-      "target_version": "a41a6cc534189730b50348cff85ca8c81e19387d669d5b0778d678c90373447c",
       "holding_return": -0.0482,
       "holding_return_coverage": 1.0,
+      "target_version": "A0000014",
       "children": [
         {
           "id": "equity",
@@ -869,9 +868,9 @@
       "name": "黄金",
       "denominator_id": "gold",
       "status": "complete",
-      "target_version": null,
       "holding_return": -0.0524,
       "holding_return_coverage": 1.0,
+      "target_version": null,
       "children": [
         {
           "id": "direct:fund-cn-000216",
@@ -890,9 +889,9 @@
       "name": "信用债",
       "denominator_id": "profit:bond:credit",
       "status": "complete",
-      "target_version": null,
       "holding_return": 0.0084,
       "holding_return_coverage": 1.0,
+      "target_version": null,
       "children": [
         {
           "id": "direct:fund-cn-000191",
@@ -931,9 +930,9 @@
       "name": "中期利率债",
       "denominator_id": "profit:bond:medium_rate",
       "status": "complete",
-      "target_version": null,
       "holding_return": 0.004,
       "holding_return_coverage": 1.0,
+      "target_version": null,
       "children": [
         {
           "id": "direct:fund-cn-007171",
@@ -952,9 +951,9 @@
       "name": "短期利率债",
       "denominator_id": "profit:bond:short_rate",
       "status": "complete",
-      "target_version": null,
       "holding_return": 0.0058,
       "holding_return_coverage": 1.0,
+      "target_version": null,
       "children": [
         {
           "id": "direct:fund-cn-007169",
@@ -983,9 +982,9 @@
       "name": "货币基金",
       "denominator_id": "profit:cash:cash",
       "status": "complete",
-      "target_version": null,
       "holding_return": 0.0,
       "holding_return_coverage": 1.0,
+      "target_version": null,
       "children": [
         {
           "id": "advisory-tiaa001001:tiaa001001-fund-000905",
@@ -1014,9 +1013,9 @@
       "name": "A股宽基",
       "denominator_id": "profit:equity:cn_broad",
       "status": "complete",
-      "target_version": null,
       "holding_return": -0.0789,
       "holding_return_coverage": 1.0,
+      "target_version": null,
       "children": [
         {
           "id": "direct:fund-cn-002656",
@@ -1075,9 +1074,9 @@
       "name": "A股红利",
       "denominator_id": "profit:equity:cn_dividend",
       "status": "complete",
-      "target_version": null,
       "holding_return": 0.0095,
       "holding_return_coverage": 1.0,
+      "target_version": null,
       "children": [
         {
           "id": "direct:fund-cn-007466",
@@ -1116,9 +1115,9 @@
       "name": "A股主题",
       "denominator_id": "profit:equity:cn_theme",
       "status": "complete",
-      "target_version": null,
       "holding_return": -0.0108,
       "holding_return_coverage": 1.0,
+      "target_version": null,
       "children": [
         {
           "id": "direct:fund-cn-000968",
@@ -1167,9 +1166,9 @@
       "name": "境外宽基",
       "denominator_id": "profit:equity:hk_broad",
       "status": "complete",
-      "target_version": null,
       "holding_return": -0.0411,
       "holding_return_coverage": 1.0,
+      "target_version": null,
       "children": [
         {
           "id": "direct:fund-cn-501302",
@@ -1198,9 +1197,9 @@
       "name": "境外个股",
       "denominator_id": "profit:equity:overseas_stock",
       "status": "complete",
-      "target_version": null,
       "holding_return": -0.1621,
       "holding_return_coverage": 1.0,
+      "target_version": null,
       "children": [
         {
           "id": "direct:stock-hk-03933",
@@ -1289,9 +1288,9 @@
       "name": "境外主题",
       "denominator_id": "profit:equity:overseas_theme",
       "status": "complete",
-      "target_version": null,
       "holding_return": -0.1568,
       "holding_return_coverage": 1.0,
+      "target_version": null,
       "children": [
         {
           "id": "direct:fund-cn-013308",
@@ -1330,9 +1329,9 @@
       "name": "黄金",
       "denominator_id": "profit:gold:gold",
       "status": "complete",
-      "target_version": null,
       "holding_return": -0.0524,
       "holding_return_coverage": 1.0,
+      "target_version": null,
       "children": [
         {
           "id": "direct:fund-cn-000216",
