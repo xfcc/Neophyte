@@ -1,10 +1,22 @@
 # xfcc 的投资实证 · Neophyte
 
+[![Data: akshare](https://img.shields.io/badge/Data%20Science-AKShare-green)](https://github.com/akfamily/akshare)
+
+我把分散在几个平台上的投资放进了[同一张看板](https://neophyte-xfcc.vercel.app/)，想看看自己到底买了什么，和原先的计划差了多少。
+
+[资产配置](https://neophyte-xfcc.vercel.app/#allocation) · [持仓实盘](https://neophyte-xfcc.vercel.app/#holdings) · [定期再平衡](https://neophyte-xfcc.vercel.app/#rebalance)
+
+比如，我通过基金持有多少银行股？
+
+打开「资产配置」，在「行业分布」里找到「银行」这一行。横着看，A500、红利低波、恒生指数里都有银行股。再看左边的「合计」，就知道银行股在我直接持有的权益基金里一共占了多大比例。
+
+这个比例是用我的基金仓位和基金定期报告披露的持股明细估算的。表头把两个日期都列了出来，方便看清这份估算用的是哪一期持股。
+
+---
+
 **好产品＋好价格＋合理仓位＋动态平衡＋长期持有。**
 
-[查看我的投资实证](https://neophyte-xfcc.vercel.app/)
-
-我对投资的期待很朴素，长期稳健、持续的获取市场的平均回报。
+我对投资的期待很朴素，长期、稳健地获取市场的平均回报。
 
 相比于每年能不能赚到市场的 β 收益，我更关心五年、十年下来，整个投资策略和投资组合的成长性和一致性。
 
