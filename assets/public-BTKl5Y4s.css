@@ -25,8 +25,9 @@ body[data-view="rebalance"] header #v2-title { font-size: clamp(24px,3vw,32px); 
 .rb-board .intro p { margin-top: 4px; }
 .rb-board .when { gap: 14px; padding: 0 0 0 24px; border-left: 1px solid #c0ebe645; }
 .rb-board .when svg { width: 27px; height: 27px; stroke-width: 1.5; color: #a3dfd3; }
-.rb-board .when b { display: block; font-size: 18px; }
-.rb-board .when b span { font-size: 13px; font-weight: 400; margin-left: 4px; }
+.rb-board .dates { display: grid; gap: 4px; }
+.rb-board .dates>div { display: flex; align-items: baseline; justify-content: space-between; gap: 16px; }
+.rb-board .when b { font-size: 16px; white-space: nowrap; }
 .rb-board .results { display: grid; grid-template-columns: repeat(3,1fr); padding: 19px 0; }
 .rb-board .result { padding: 0 clamp(15px,2.5cqw,26px); min-width: 0; }
 .rb-board .result+.result { border-left: 1px solid var(--line); }
@@ -112,7 +113,7 @@ body[data-view="rebalance"] header #v2-title { font-size: clamp(24px,3vw,32px); 
  .rb-board .intro h2 { font-size: 20px; }
  .rb-board .intro p { font-size: 12px; }
  .rb-board .when { border-left: 0; border-top: 1px solid #ffffff30; padding: 11px 0 0; width: 100%; gap: 6px; }
- .rb-board .when div { flex: 1; display: flex; flex-wrap: wrap; gap: 4px; align-items: center; justify-content: space-between; }
+ .rb-board .dates { flex: 1; }
  .rb-board .when svg { width: 17px; height: 17px; }
  .rb-board .when b { font-size: 14px; }
  .rb-board .when small { font-size: 12px; }
@@ -151,7 +152,6 @@ body[data-view="rebalance"] header #v2-title { font-size: clamp(24px,3vw,32px); 
  .rb-board .grid .fundname small { display: block; margin: 0; }
  .rb-board .grid .state { font-size: 11.5px; }
  .rb-board .grid .bounds { font-size: 11px; }
- .rb-board .when b span { margin-left: 0; }
  .rb-board .grid .narrow { font-size: 11px; }
 }
 :root {
