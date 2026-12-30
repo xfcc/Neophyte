@@ -1,5 +1,4 @@
-body[data-view="rebalance"] :is(.v2-date,#v2-coverage,#v2-status,.eyebrow),.rb-stamp { display: none; }
-body[data-view="rebalance"] .rb-stamp { display: block; font-size: 13px; color: var(--muted); }
+body[data-view="rebalance"] :is(.v2-date,#v2-coverage,#v2-status,.eyebrow) { display: none; }
 body[data-view="rebalance"] header.v2-hero { display: flex; flex-direction: row; align-items: baseline; flex-wrap: wrap; justify-content: space-between; gap: 6px 12px; margin-bottom: 16px; }
 body[data-view="rebalance"] header #v2-title { font-size: clamp(24px,3vw,32px); }
 .rb-board{
