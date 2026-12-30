@@ -783,3 +783,21 @@ body[data-view] .v2-table-wrap td[data-yield] small { white-space:normal; }
 .target-timeline summary{cursor:pointer}
 .target-timeline time{color:var(--ink);font-weight:600;margin-right:8px}
 @media(max-width:630px){.style-cards{grid-template-columns:1fr}.style-item{display:grid;grid-template-columns:1fr 1.1fr;align-items:center;gap:0 16px}.style-item small{grid-column:1/-1}.style-item strong{font-size:15px}.style-track{margin:0}.style-box{padding:12px}}
+
+/* Account mix has its own denominator, separate from the global target bars. */
+.advisory-mix { margin: 16px 0; padding: 15px 18px; background: var(--paper); border-radius: 10px; }
+.mix-title, .mix-values { display: flex; align-items: baseline; justify-content: space-between; gap: 4px 16px; flex-wrap: wrap; }
+.mix-title strong { font-size: 15px; font-weight: 600; }
+.mix-title span, .advisory-mix p { color: var(--muted); font-size: 12px; line-height: 1.6; }
+.mix-title span:empty { display: none; }
+.mix-bar { display: flex; gap: 2px; height: 9px; margin: 12px 0 10px; border-radius: 5px; overflow: hidden; }
+.mix-values span { color: var(--muted); font-size: 13px; display: inline-flex; align-items: center; gap: 7px; }
+.mix-values i { width: 9px; height: 9px; border-radius: 3px; }
+.mix-values b { color: var(--ink); font-size: 15px; font-weight: 600; font-variant-numeric: tabular-nums; }
+@media (max-width: 580px) {
+  .advisory-mix { padding: 12px; }
+  .mix-title span { flex-basis: 100%; }
+  .mix-values { gap: 6px; }
+  .mix-values span { font-size: 12px; display: grid; grid-template-columns: auto 1fr; gap: 4px; }
+  .mix-values b { grid-column: 1 / -1; }
+}

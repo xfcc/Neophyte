@@ -9,7 +9,23 @@
       "status": "missing",
       "holding_return": null,
       "daily_return": null,
-      "allocations": [],
+      "allocations": [
+        {
+          "bucket": "equity",
+          "name": "股票基金",
+          "weight": 0.5302
+        },
+        {
+          "bucket": "bond",
+          "name": "债券基金",
+          "weight": 0.2642
+        },
+        {
+          "bucket": "cash",
+          "name": "现金及货币基金",
+          "weight": 0.2056
+        }
+      ],
       "components": [
         {
           "asset_id": "tiaa001001-fund-000905",
