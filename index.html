@@ -6,8 +6,8 @@
   <meta name="robots" content="noindex,nofollow,noarchive" />
   <title>Neophyte · 资产观察</title>
   <link rel="icon" href="data:," />
-  <script type="module" crossorigin src="./assets/public-BZnJLVeq.js"></script>
-  <link rel="stylesheet" crossorigin href="./assets/public-DrDmnyAw.css">
+  <script type="module" crossorigin src="./assets/public-BIszWLgY.js"></script>
+  <link rel="stylesheet" crossorigin href="./assets/public-CcxEju0c.css">
 </head>
 <body>
 <a class="skip-link" href="#main-content">跳到主要内容</a>
@@ -31,7 +31,25 @@
     <div id="v2-allocation-dashboard"></div>
   </section>
   <section data-v2-panel="holdings" hidden>
-    <section class="panel v2-panel"><div id="v2-holdings"></div><p class="section-note">持仓盈亏按当前汇率折算，不含历史汇率损益。</p></section>
+    <section class="panel v2-panel"><div id="v2-holdings"></div></section>
+    <details class="data-notes">
+      <summary>数据说明</summary>
+      <section>
+        <h3>持仓占比与盈亏</h3>
+        <p>持仓占比以全账户投资资产为分母，分类占比以当前细分类资产为分母。同一产品的直持和投顾仓位合并计算，盈亏分别列示。</p>
+        <p>持仓盈亏按当前汇率折算，不含历史汇率损益。5日和30日涨跌为区间累计涨跌幅，缺少数据时显示「—」。</p>
+      </section>
+      <section>
+        <h3>股票估值</h3>
+        <p>PE（市盈率）和 PB（市净率）栏中，竖线左侧是估值倍数，右侧是历史分位。分位取近十年的可比数据，不足十年时使用全部可比历史。</p>
+        <div id="holdings-sector-notes"></div>
+      </section>
+      <section>
+        <h3>债券与黄金</h3>
+        <p>债券栏左侧为参照曲线的到期收益率，右侧为历史分位。曲线收益率不代表基金预期收益。</p>
+        <p>黄金分位反映 Au99.99 人民币收盘价在历史数据中的位置。</p>
+      </section>
+    </details>
   </section>
 
   <footer class="v2-footer">
